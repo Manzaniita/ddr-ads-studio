@@ -8,8 +8,14 @@ export interface KineticSubtitlesProps {
 }
 
 const KEYWORD_PATTERN =
-  /^(\d+[.,]?\d*(?:K|MP|GB|TB|Hz|M|m|°|W|ms|FPS|dB|%|cm|mm)?|IP\d+|Wi-Fi|FullHD|2K|4K|360°?|350°?|80°?|30M|Pro|HD|RGB|DDR)[.,!?:;]*$/i;
+  /^(\d+[.,]?\d*(?:K|MP|GB|TB|Hz|M|m|°|W|ms|FPS|dB|%|cm|mm)?|IP\d+|Wi-Fi|FullHD|2K|4K|360°?|350°?|80°?|30M|Pro|HD|EZVIZ|DDR)[.,!?:;¡¿]*$/i;
 
+/**
+ * Clean Flagship Reels Subtitles (modeled after the Ezviz C8c 4K reference):
+ * - Upper-third centered, crisp white sans-serif bold with subtle clean shadow
+ * - Zero heavy box background, zero duplicate titles
+ * - Technical numbers/specs subtly highlighted in warm yellow
+ */
 export const KineticSubtitles: React.FC<KineticSubtitlesProps> = ({
   subtitles,
 }) => {
@@ -26,18 +32,11 @@ export const KineticSubtitles: React.FC<KineticSubtitlesProps> = ({
   }
 
   const segStartFrame = Math.round(activeSegment.startSec * fps);
-  const segEndFrame = Math.round(activeSegment.endSec * fps);
   const enterProgress = spring({
     frame: frame - segStartFrame,
     fps,
-    config: { damping: 18, stiffness: 240, mass: 0.55 },
+    config: { damping: 20, stiffness: 260, mass: 0.5 },
   });
-  const fadeOut = interpolate(
-    frame,
-    [Math.max(segStartFrame, segEndFrame - 4), segEndFrame],
-    [1, 0],
-    { extrapolateLeft: "clamp", extrapolateRight: "clamp" }
-  );
 
   const isVertical = height > width;
   const tokens = activeSegment.text.trim().split(/\s+/).filter(Boolean);
@@ -46,15 +45,15 @@ export const KineticSubtitles: React.FC<KineticSubtitlesProps> = ({
     <div
       style={{
         position: "absolute",
-        left: isVertical ? 64 : 110,
-        right: isVertical ? 64 : 110,
-        top: isVertical ? 230 : 72,
+        left: isVertical ? 76 : 120,
+        right: isVertical ? 76 : 120,
+        top: isVertical ? 210 : 68,
         display: "flex",
         justifyContent: "center",
         pointerEvents: "none",
         zIndex: 45,
-        opacity: enterProgress * fadeOut,
-        transform: `translateY(${interpolate(enterProgress, [0, 1], [16, 0])}px) scale(${interpolate(enterProgress, [0, 1], [0.95, 1])})`,
+        opacity: enterProgress,
+        transform: `translateY(${interpolate(enterProgress, [0, 1], [10, 0])}px)`,
       }}
     >
       <div
@@ -62,16 +61,15 @@ export const KineticSubtitles: React.FC<KineticSubtitlesProps> = ({
           display: "flex",
           flexWrap: "wrap",
           justifyContent: "center",
-          gap: "8px 14px",
+          gap: "6px 13px",
           fontFamily: "'Inter', 'Segoe UI', system-ui, sans-serif",
-          fontWeight: 900,
-          fontSize: isVertical ? 62 : 48,
-          lineHeight: 1.12,
-          letterSpacing: "-0.02em",
+          fontWeight: 800,
+          fontSize: isVertical ? 54 : 44,
+          lineHeight: 1.18,
+          letterSpacing: "-0.015em",
           textAlign: "center",
-          WebkitTextStroke: "3px #000000",
           textShadow:
-            "0 4px 0 #000, 0 -4px 0 #000, 4px 0 0 #000, -4px 0 0 #000, 4px 4px 0 #000, -4px -4px 0 #000, 0 12px 28px rgba(0,0,0,0.6)",
+            "0 3px 10px rgba(0,0,0,0.85), 0 1px 3px rgba(0,0,0,0.95), 0 0 2px #000",
         }}
       >
         {tokens.map((word, idx) => {

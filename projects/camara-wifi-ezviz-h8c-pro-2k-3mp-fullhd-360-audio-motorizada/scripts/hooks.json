@@ -1,33 +1,33 @@
 {
-  "selected_angle_id": "angle_exterior",
+  "selected_angle_id": "angle_01",
   "hooks": [
     {
-      "hook_id": "hook_001",
+      "hook_id": "hook_01",
       "archetype": "macro_reveal",
-      "spoken_line": "Mira cada ángulo, sin perder detalle",
-      "on_screen_text": "360° sin puntos ciegos",
-      "visual_action": "Primer plano extremo del lente girando 360°, luz RGB resaltando la motorización",
-      "sfx_cue": "clic mecánico + zumbido de motor",
-      "retention_score_estimate": 4
+      "spoken_line": "Mira todo sin moverte",
+      "on_screen_text": "Vista 360° sin límites",
+      "visual_action": "Extreme close‑up of rotating lens showing 360° sweep",
+      "sfx_cue": "Mechanical click then whir",
+      "retention_score_estimate": 1
     },
     {
-      "hook_id": "hook_002",
+      "hook_id": "hook_02",
       "archetype": "pain_callout",
-      "spoken_line": "¿Tu cámara se queda en negro?",
-      "on_screen_text": "No más negro",
-      "visual_action": "Pantalla se congela y la cámara muestra una vista nítida al reiniciar",
-      "sfx_cue": "ruido de error digital",
-      "retention_score_estimate": 3
+      "spoken_line": "¿Cansado de videos borrosos?",
+      "on_screen_text": "2K nítido siempre",
+      "visual_action": "Split‑screen: blurry night vs crisp 2K footage",
+      "sfx_cue": "Static glitch then clear chime",
+      "retention_score_estimate": 1
     },
     {
-      "hook_id": "hook_003",
+      "hook_id": "hook_03",
       "archetype": "spec_claim",
-      "spoken_line": "2K real, 3MP, audio 360°",
-      "on_screen_text": "Calidad sin compromiso",
-      "visual_action": "División pantalla: a la izquierda 1080p, a la derecha 2K con audio envolvente",
-      "sfx_cue": "clic nítido de enfoque",
-      "retention_score_estimate": 5
+      "spoken_line": "2K, audio 360°, motoriza",
+      "on_screen_text": "Todo en una cámara",
+      "visual_action": "Icons pop: 2K, 3MP, 360° audio, motor",
+      "sfx_cue": "Tech beep",
+      "retention_score_estimate": 1
     }
   ],
-  "winner_hook_id": "hook_003"
+  "winner_hook_id": "hook_02"
 }

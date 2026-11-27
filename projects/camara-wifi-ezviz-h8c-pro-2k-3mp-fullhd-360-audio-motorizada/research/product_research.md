@@ -12,4 +12,4 @@
 - **Tipo H.265**: Perfil principal (ddr_store)
 - **Red cableada**: RJ45 x 1 (puerto Ethernet adaptativo 10M/100M) (ddr_store)
 - **Almacenamiento local**: Ranura para tarjetas micro-SD (hasta 512 GB) (ddr_store)
-- **Almacenamiento en la nube**: Servicio de almacenamiento en la nube EZVIZ (requiere suscripción) (ddr_store)
+- **Almacenamiento en la nube**: Servicio de almacenamiento en la nube EZVIZ (requiere s (ddr_store)

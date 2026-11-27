@@ -1,9 +1,33 @@
 from __future__ import annotations
 
+import re
 from pathlib import Path
 from typing import Any
 
 from orchestrator.config import settings
+
+
+def _phonetic_spanish_tts(text: str) -> str:
+    """Prevents Edge-TTS from misreading tech acronyms (e.g., '2K' as 'dos Kelvin')."""
+    replacements = [
+        (r"\b2K\b", "dos ka"),
+        (r"\b4K\b", "cuatro ka"),
+        (r"\b8K\b", "ocho ka"),
+        (r"\b(\d+)\s?MP\b", r"\1 megapíxeles"),
+        (r"\b(\d+)\s?M\b", r"\1 metros"),
+        (r"\b(\d+)\s?GB\b", r"\1 gigabytes"),
+        (r"\b(\d+)\s?TB\b", r"\1 terabytes"),
+        (r"\bWi-?Fi\b", "wai fai"),
+        (r"\bH8c\b", "hache ocho ce"),
+        (r"\bC8c\b", "ce ocho ce"),
+        (r"\bEzviz\b", "Esvis"),
+        (r"\bddr\.com\.ar\b", "de de erre punto com punto ar"),
+        (r"\bDDR\b", "De De Erre"),
+    ]
+    out = text
+    for pattern, repl in replacements:
+        out = re.sub(pattern, repl, out, flags=re.IGNORECASE)
+    return out
 
 
 def _fmt_srt_time(seconds: float) -> str:
@@ -20,15 +44,17 @@ async def synthesize_voice_edge_tts(
     out_mp3: Path,
     out_srt: Path,
     voice: str | None = None,
-    rate: str = "+4%",
+    rate: str = "+13%",
+    pitch: str = "+3Hz",
     dry_run: bool = False,
 ) -> dict[str, Any]:
     """
-    Synthesizes natural Argentine Spanish voiceover using Microsoft Edge-TTS
-    (100% free, cloud-hosted, 0% local GPU) and extracts word-level captions.
+    Synthesizes energetic Argentine Spanish commercial voiceover using Microsoft Edge-TTS
+    with phonetic tech-acronym sanitization so '2K' never sounds like 'dos Kelvin'.
     """
     selected_voice = voice or settings.tts_default_voice
     words = [w for w in text.split() if w.strip()]
+    spoken_text = _phonetic_spanish_tts(text)
 
     if dry_run or not text.strip():
         captions = _estimate_captions(words)
@@ -46,7 +72,7 @@ async def synthesize_voice_edge_tts(
     try:
         import edge_tts  # type: ignore
 
-        communicate = edge_tts.Communicate(text, selected_voice, rate=rate)
+        communicate = edge_tts.Communicate(spoken_text, selected_voice, rate=rate, pitch=pitch)
         word_timings: list[dict[str, Any]] = []
         audio_chunks: list[bytes] = []
 

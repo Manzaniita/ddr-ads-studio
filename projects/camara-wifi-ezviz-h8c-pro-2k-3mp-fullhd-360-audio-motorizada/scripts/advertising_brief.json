@@ -1,45 +1,45 @@
 {
-  "campaign_id": "CAM-EZVIZ-H8C-20231127",
-  "funnel_stage": "MOF",
+  "campaign_id": "CAM-EZVIZ-H8C-20231127-001",
+  "funnel_stage": "TOF",
   "angles": [
     {
       "angle_id": "A1",
       "framework": "PAS",
-      "core_promise": "Observa cada rincón de tu entorno con visión 360° y detalle 2K",
+      "core_promise": "Vigilancia total sin puntos ciegos en tu patio o negocio.",
       "proof_points": [
-        "Movimiento panorámico: 350°, Inclinación: 80°",
-        "Alcance de la visión nocturna mediante infrarrojos: 30M",
-        "Compresión de vídeo: H.265/H.264"
+        "Cobertura panorámica de 350° y 80° de inclinación",
+        "Visión nocturna de 30 m con filtro infrarrojo de cambio automático",
+        "Almacenamiento local de hasta 512 GB y opción de nube EZVIZ"
       ],
-      "objection_handler": "Si te preocupa el almacenamiento, la cámara acepta micro‑SD de hasta 512 GB y puedes usar la nube EZVIZ bajo suscripción.",
-      "cta_primary": "Solicita la tuya por WhatsApp y aprovecha el stock inmediato",
-      "tone": "Informativo y confiable"
+      "objection_handler": "Aunque el precio es mayor que una cámara fija, la rotación 360° elimina la necesidad de comprar varias unidades.",
+      "cta_primary": "Compra ahora en https://ddr.com.ar/producto/camara-wifi-ezviz-h8c-pro-2k-3mp-fullhd-360-audio-motorizada/",
+      "tone": "informativo y cercano"
     },
     {
       "angle_id": "A2",
       "framework": "AIDA",
-      "core_promise": "Control total desde tu móvil: gira, inclina y habla con quien está fuera",
+      "core_promise": "Controla tu espacio exterior en tiempo real, con video FullHD y audio bidireccional.",
       "proof_points": [
-        "Red cableada: RJ45 x 1 (puerto Ethernet adaptativo 10M/100M)",
-        "Día y noche: Filtro de paso infrarrojo con cambio automático",
-        "Audio bidireccional: 360 Audio"
+        "Compresión H.265/H.264 para streaming fluido",
+        "Puerto Ethernet RJ45 adaptativo 10/100 M para conexión estable",
+        "Audio 360° con micrófono y altavoz integrados"
       ],
-      "objection_handler": "Con la conexión Ethernet garantizas señal estable sin interrupciones, ideal para streaming en vivo.",
-      "cta_primary": "Haz clic y compra con cuotas sin interés",
-      "tone": "Dinámico y cercano"
+      "objection_handler": "Si temes la complejidad, la instalación es plug‑and‑play y el soporte técnico está incluido.",
+      "cta_primary": "Solicita asesoría por WhatsApp al +54 9 11‑1234‑5678",
+      "tone": "dinámico y persuasivo"
     },
     {
       "angle_id": "A3",
       "framework": "BAB",
-      "core_promise": "Antes: cámaras con visión limitada y audio unidireccional. Después: la Ezviz H8c Pro cubre 360°, día y noche, y habla contigo. Puente: la única cámara con movimiento 350° y almacenamiento local de 512 GB",
+      "core_promise": "De una vigilancia limitada a una cobertura total con una sola cámara inteligente.",
       "proof_points": [
-        "Movimiento panorámico: 350°, Inclinación: 80°",
-        "Almacenamiento local: Ranura para tarjetas micro‑SD (hasta 512 GB)",
-        "Día y noche: Filtro de paso infrarrojo con cambio automático"
+        "Movimiento panorámico 350° + inclinación 80°",
+        "Alcance nocturno de 30 m con infrarrojos",
+        "Almacenamiento en micro‑SD (hasta 512 GB) y nube EZVIZ"
       ],
-      "objection_handler": "Aunque la suscripción a la nube tiene costo, el micro‑SD te permite grabar sin gastos recurrentes.",
-      "cta_primary": "Compra ahora y recibe garantía oficial",
-      "tone": "Persuasivo y comparativo"
+      "objection_handler": "No necesitas varios dispositivos ni cables extra; la cámara se conecta vía Wi‑Fi o Ethernet.",
+      "cta_primary": "Añádela al carrito y aprovecha envío a todo el país",
+      "tone": "clarificador y confiable"
     }
   ],
   "recommended_angle_id": "A1"

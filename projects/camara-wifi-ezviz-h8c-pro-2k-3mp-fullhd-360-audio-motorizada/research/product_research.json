@@ -41,29 +41,30 @@
     },
     {
       "label": "Almacenamiento en la nube",
-      "value": "Servicio de almacenamiento en la nube EZVIZ (requiere suscripción)",
+      "value": "Servicio de almacenamiento en la nube EZVIZ (requiere s",
       "source": "ddr_store"
     }
   ],
   "unverified_gaps": [],
   "top_3_usps": [
-    "Rendimiento confiable respaldado por garantía oficial",
-    "Disponibilidad directa en DDR Computación con envíos a todo el país",
-    "Diseño y especificaciones oficiales de Ezviz"
+    "Cobertura panorámica de 350° y 80° de inclinación para vigilancia total del entorno",
+    "Visión nocturna de hasta 30 m con filtro infrarrojo de cambio automático",
+    "Almacenamiento local de hasta 512 GB y opción de nube EZVIZ para grabaciones seguras"
   ],
   "target_persona": {
     "segment": "Profesionales y creadores de contenido",
     "pain_points": [
-      "Cuellos de botella o periféricos imprecisos en el setup diario"
+      "Necesitan monitorear espacios exteriores con alta cobertura y calidad de video",
+      "Requieren acceso remoto y almacenamiento seguro de las grabaciones"
     ],
-    "desired_outcome": "Vigilancia de alta calidad con visión 360° y audio bidireccional para exteriores"
+    "desired_outcome": "Vigilar su entorno en tiempo real con alta resolución y sin interrupciones"
   },
   "commercial_offer": {
-    "price_display": "ARS $104,998.95",
+    "price_display": "ARS 104,998.95",
     "promo_hooks": [
-      "Stock inmediato",
       "Envíos a todo el país",
-      "Garantía oficial"
+      "Garantía oficial",
+      "Stock inmediato"
     ]
   },
   "source_url": "https://ddr.com.ar/producto/camara-wifi-ezviz-h8c-pro-2k-3mp-fullhd-360-audio-motorizada/",

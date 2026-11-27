@@ -2,7 +2,7 @@
   "version": "1.0",
   "campaignId": "camara-wifi-ezviz-h8c-pro-2k-3mp-fullhd-360-audio-motorizada",
   "fps": 30,
-  "durationSec": 19.5,
+  "durationSec": 20.0,
   "format": "9:16",
   "brand": {
     "name": "DDR Computación",
@@ -50,10 +50,10 @@
       "id": "S01",
       "type": "intro",
       "startSec": 0.0,
-      "durationSec": 2.5,
+      "durationSec": 2.8,
       "headline": "Conocé la Ezviz H8c Pro 2K",
       "subheadline": "Ezviz",
-      "mediaUrl": "assets/keyframe_S01.jpg",
+      "mediaUrl": "https://ddr.com.ar/wp-content/uploads/2026/10/D_NQ_NP_2X_922275-MLA79864696600_102024-F-965x1024.webp",
       "videoUrl": "",
       "isFullBleedKeyframe": true,
       "mediaFallbackLabel": "Camara Wifi Ezviz H8c Pro 2k 3mp Fullhd 360 Audio Motorizada Exterior",
@@ -69,13 +69,13 @@
     {
       "id": "S02",
       "type": "hero_feature",
-      "startSec": 2.5,
-      "durationSec": 2.5,
-      "headline": "350° panorama, 80° inclinación",
+      "startSec": 2.8,
+      "durationSec": 2.8,
+      "headline": "350° de movimiento panorámico",
       "subheadline": "",
       "mediaUrl": "https://ddr.com.ar/wp-content/uploads/2026/10/D_NQ_NP_2X_642218-MLA92443864964_092025-F-753x1024.webp",
       "videoUrl": "",
-      "isFullBleedKeyframe": false,
+      "isFullBleedKeyframe": true,
       "mediaFallbackLabel": "Camara Wifi Ezviz H8c Pro 2k 3mp Fullhd 360 Audio Motorizada Exterior",
       "specs": [
         {
@@ -110,11 +110,11 @@
     {
       "id": "S03",
       "type": "design_install",
-      "startSec": 5.0,
-      "durationSec": 2.5,
-      "headline": "Instalación rápida y compacta",
+      "startSec": 5.6,
+      "durationSec": 2.8,
+      "headline": "Instalación rápida, diseño compacto",
       "subheadline": "",
-      "mediaUrl": "https://image.pollinations.ai/prompt/Compact%20installation%20scene%2C%20Ezviz%20H8c%20Pro%202K%20being%20installed%20on%20a%20sleek%20wall%20mount%2C%20minimalistic%20white%20background%2C%20light%20blue%20accents%2C%20close-up%20on%20mounting%20hardware%2C%20no%20text?width=768&height=1344&seed=203&model=flux&nologo=true&enhance=true",
+      "mediaUrl": "https://ddr.com.ar/wp-content/uploads/2026/10/D_NQ_NP_765286-MLA97462816033_112025-O.webp",
       "videoUrl": "",
       "isFullBleedKeyframe": true,
       "mediaFallbackLabel": "Camara Wifi Ezviz H8c Pro 2k 3mp Fullhd 360 Audio Motorizada Exterior",
@@ -130,11 +130,11 @@
     {
       "id": "S04",
       "type": "smart_pip",
-      "startSec": 7.5,
-      "durationSec": 3.0,
-      "headline": "Control inteligente, día y noche",
+      "startSec": 8.4,
+      "durationSec": 2.8,
+      "headline": "Filtro infrarrojo automático",
       "subheadline": "",
-      "mediaUrl": "https://image.pollinations.ai/prompt/Smart%20PIP%20interface%20on%20a%20smartphone%20screen%2C%20Ezviz%20H8c%20Pro%202K%20live%20feed%2C%20minimalistic%20white%20background%2C%20light%20blue%20UI%20elements%2C%20no%20text?width=768&height=1344&seed=204&model=flux&nologo=true&enhance=true",
+      "mediaUrl": "https://ddr.com.ar/wp-content/uploads/2026/10/D_NQ_NP_2X_721673-MLA96154074482_102025-F-1024x899.webp",
       "videoUrl": "",
       "isFullBleedKeyframe": true,
       "mediaFallbackLabel": "Camara Wifi Ezviz H8c Pro 2k 3mp Fullhd 360 Audio Motorizada Exterior",
@@ -150,11 +150,11 @@
     {
       "id": "S05",
       "type": "versatility",
-      "startSec": 10.5,
-      "durationSec": 3.0,
-      "headline": "30M visión nocturna",
+      "startSec": 11.2,
+      "durationSec": 2.8,
+      "headline": "Visión nocturna 30M",
       "subheadline": "",
-      "mediaUrl": "https://image.pollinations.ai/prompt/Night%20vision%20mode%2C%2030m%20range%2C%20camera%20pointing%20outdoors%2C%20minimalistic%20white%20background%2C%20subtle%20blue%20glow%2C%20no%20text?width=768&height=1344&seed=205&model=flux&nologo=true&enhance=true",
+      "mediaUrl": "https://ddr.com.ar/wp-content/uploads/2026/10/D_NQ_NP_2X_945109-MLA79864593272_102024-F.webp",
       "videoUrl": "",
       "isFullBleedKeyframe": true,
       "mediaFallbackLabel": "Camara Wifi Ezviz H8c Pro 2k 3mp Fullhd 360 Audio Motorizada Exterior",
@@ -191,11 +191,11 @@
     {
       "id": "S06",
       "type": "contrast_night",
-      "startSec": 13.5,
-      "durationSec": 3.0,
-      "headline": "Brilla en la oscuridad",
+      "startSec": 14.0,
+      "durationSec": 2.8,
+      "headline": "Calidad 2K 3MP",
       "subheadline": "",
-      "mediaUrl": "https://image.pollinations.ai/prompt/Exterior%20night%20scene%2C%20Ezviz%20H8c%20Pro%202K%20illuminated%20by%20warm%20light%2C%20minimalistic%20white%20background%2C%20subtle%20blue%20accents%2C%20no%20text?width=768&height=1344&seed=206&model=flux&nologo=true&enhance=true",
+      "mediaUrl": "https://ddr.com.ar/wp-content/uploads/2026/10/D_NQ_NP_2X_641577-MLA79864620162_102024-F-1024x521.webp",
       "videoUrl": "",
       "isFullBleedKeyframe": true,
       "mediaFallbackLabel": "Camara Wifi Ezviz H8c Pro 2k 3mp Fullhd 360 Audio Motorizada Exterior",
@@ -211,13 +211,13 @@
     {
       "id": "S07",
       "type": "outro_white",
-      "startSec": 16.5,
-      "durationSec": 3.0,
+      "startSec": 16.8,
+      "durationSec": 3.2,
       "headline": "DDR Computación · ddr.com.ar",
       "subheadline": "",
       "mediaUrl": "https://ddr.com.ar/wp-content/uploads/2026/10/D_NQ_NP_2X_922275-MLA79864696600_102024-F-965x1024.webp",
       "videoUrl": "",
-      "isFullBleedKeyframe": false,
+      "isFullBleedKeyframe": true,
       "mediaFallbackLabel": "Camara Wifi Ezviz H8c Pro 2k 3mp Fullhd 360 Audio Motorizada Exterior",
       "specs": [],
       "cameraMotion": "static",
@@ -240,61 +240,49 @@
       "id": "sub_2",
       "startSec": 1.74,
       "endSec": 3.28,
-      "text": "Pro 2K. Movimiento panorámico"
+      "text": "Pro 2K Movimiento panorámico"
     },
     {
       "id": "sub_3",
       "startSec": 3.28,
       "endSec": 4.82,
-      "text": "de 350°, inclinación 80°."
+      "text": "de 350° Instalación rápida,"
     },
     {
       "id": "sub_4",
       "startSec": 4.82,
       "endSec": 6.35,
-      "text": "Instala en minutos, diseño"
+      "text": "diseño compacto Filtro infrarrojo"
     },
     {
       "id": "sub_5",
       "startSec": 6.35,
       "endSec": 7.89,
-      "text": "compacto. Control inteligente, día"
+      "text": "automático, día y noche"
     },
     {
       "id": "sub_6",
       "startSec": 7.89,
       "endSec": 9.43,
-      "text": "y noche automático. Visión"
+      "text": "Visión nocturna hasta 30"
     },
     {
       "id": "sub_7",
       "startSec": 9.43,
       "endSec": 10.97,
-      "text": "nocturna hasta 30 metros."
+      "text": "metros Calidad 2K 3MP,"
     },
     {
       "id": "sub_8",
       "startSec": 10.97,
       "endSec": 12.51,
-      "text": "Brilla en la oscuridad,"
+      "text": "siempre clara Consigue la"
     },
     {
       "id": "sub_9",
       "startSec": 12.51,
       "endSec": 14.05,
-      "text": "sin perder detalle. Consigue"
-    },
-    {
-      "id": "sub_10",
-      "startSec": 14.05,
-      "endSec": 15.58,
-      "text": "la tuya en DDR"
-    },
-    {
-      "id": "sub_11",
-      "startSec": 15.58,
-      "endSec": 16.38,
-      "text": "Computación."
+      "text": "tuya en DDR Computación"
     }
   ],
   "audio": {

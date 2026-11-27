@@ -3,8 +3,8 @@
   "source_url": "https://ddr.com.ar/producto/camara-wifi-ezviz-h8c-pro-2k-3mp-fullhd-360-audio-motorizada/",
   "pipeline": "product_ad_30s",
   "status": "completed",
-  "created_at": "2026-11-27T19:09:06.501161+00:00",
-  "updated_at": "2026-11-27T19:09:46.603109+00:00",
+  "created_at": "2026-11-27T20:09:21.065461+00:00",
+  "updated_at": "2026-11-27T20:10:05.930889+00:00",
   "agents": {
     "01_executive_director": {
       "id": "01_executive_director",
@@ -14,7 +14,7 @@
       "provider": "gemini_free",
       "deliverable": "research/production_plan.json",
       "note": "Plan aprobado (30s, $0 cap)",
-      "updated_at": "2026-11-27T19:09:06.505239+00:00"
+      "updated_at": "2026-11-27T20:09:21.070749+00:00"
     },
     "02_product_intelligence": {
       "id": "02_product_intelligence",
@@ -24,7 +24,7 @@
       "provider": "gemini_free",
       "deliverable": "research/product_research.json",
       "note": "8 specs y 6 fotos reales",
-      "updated_at": "2026-11-27T19:09:12.148682+00:00"
+      "updated_at": "2026-11-27T20:09:29.238777+00:00"
     },
     "03_source_verification": {
       "id": "03_source_verification",
@@ -34,7 +34,7 @@
       "provider": "gemini_free",
       "deliverable": "research/verification_report.json",
       "note": "Verificado (8 specs aprobadas)",
-      "updated_at": "2026-11-27T19:09:12.151726+00:00"
+      "updated_at": "2026-11-27T20:09:29.240465+00:00"
     },
     "04_marketing_strategist": {
       "id": "04_marketing_strategist",
@@ -44,7 +44,7 @@
       "provider": "gemini_free",
       "deliverable": "scripts/advertising_brief.json",
       "note": "Ángulo: tech_premium",
-      "updated_at": "2026-11-27T19:09:16.965674+00:00"
+      "updated_at": "2026-11-27T20:09:33.459495+00:00"
     },
     "05_hook_specialist": {
       "id": "05_hook_specialist",
@@ -54,7 +54,7 @@
       "provider": "gemini_free",
       "deliverable": "scripts/hooks.json",
       "note": "3 hooks evaluados",
-      "updated_at": "2026-11-27T19:09:21.055287+00:00"
+      "updated_at": "2026-11-27T20:09:37.374252+00:00"
     },
     "06_creative_director": {
       "id": "06_creative_director",
@@ -64,7 +64,7 @@
       "provider": "gemini_free",
       "deliverable": "scripts/creative_direction.json",
       "note": "Dirección comercial minimalista 7 escenas + PiP + contraste nocturno",
-      "updated_at": "2026-11-27T19:09:21.058073+00:00"
+      "updated_at": "2026-11-27T20:09:37.377010+00:00"
     },
     "07_copywriter_script": {
       "id": "07_copywriter_script",
@@ -73,8 +73,8 @@
       "status": "done",
       "provider": "gemini_free",
       "deliverable": "scripts/script.json",
-      "note": "7 escenas rápidas (19.5s)",
-      "updated_at": "2026-11-27T19:09:24.757643+00:00"
+      "note": "7 escenas rápidas (20.0s)",
+      "updated_at": "2026-11-27T20:09:40.980803+00:00"
     },
     "08_storyboard": {
       "id": "08_storyboard",
@@ -84,7 +84,7 @@
       "provider": "gemini_free",
       "deliverable": "storyboard/storyboard.json",
       "note": "7 escenas planificadas",
-      "updated_at": "2026-11-27T19:09:24.762524+00:00"
+      "updated_at": "2026-11-27T20:09:40.984115+00:00"
     },
     "09_product_fidelity": {
       "id": "09_product_fidelity",
@@ -94,7 +94,7 @@
       "provider": "gemini_free",
       "deliverable": "storyboard/product_fidelity.json",
       "note": "Fidelidad protegida (6 refs oficiales)",
-      "updated_at": "2026-11-27T19:09:24.768295+00:00"
+      "updated_at": "2026-11-27T20:09:40.988020+00:00"
     },
     "10_cinematography": {
       "id": "10_cinematography",
@@ -104,7 +104,7 @@
       "provider": "gemini_free",
       "deliverable": "storyboard/shotlist.json",
       "note": "7 tomas técnicas definidas ($0)",
-      "updated_at": "2026-11-27T19:09:24.772669+00:00"
+      "updated_at": "2026-11-27T20:09:40.991172+00:00"
     },
     "11_visual_generation": {
       "id": "11_visual_generation",
@@ -114,7 +114,7 @@
       "provider": "gemini_free",
       "deliverable": "assets/visual_manifest.json",
       "note": "7 Keyframes estilo Buzzy + prompts I2V listos ($0, 0% GPU local)",
-      "updated_at": "2026-11-27T19:09:42.347536+00:00"
+      "updated_at": "2026-11-27T20:10:02.351479+00:00"
     },
     "12_motion_graphics": {
       "id": "12_motion_graphics",
@@ -124,7 +124,7 @@
       "provider": "gemini_free",
       "deliverable": "assets/motion_graphics.json",
       "note": "4 callouts animados configurados",
-      "updated_at": "2026-11-27T19:09:42.349683+00:00"
+      "updated_at": "2026-11-27T20:10:02.354734+00:00"
     },
     "13_voice_director": {
       "id": "13_voice_director",
@@ -134,7 +134,7 @@
       "provider": "edge-tts",
       "deliverable": "audio/voice_direction.json",
       "note": "Voz es-AR-TomasNeural (synthesized_cloud_ok)",
-      "updated_at": "2026-11-27T19:09:46.591691+00:00"
+      "updated_at": "2026-11-27T20:10:05.909845+00:00"
     },
     "14_sound_design": {
       "id": "14_sound_design",
@@ -144,7 +144,7 @@
       "provider": "gemini_free",
       "deliverable": "audio/audio_plan.json",
       "note": "6 pistas A1–A6 (modern_tech_uplift, 122 BPM)",
-      "updated_at": "2026-11-27T19:09:46.593864+00:00"
+      "updated_at": "2026-11-27T20:10:05.913396+00:00"
     },
     "15_video_editor": {
       "id": "15_video_editor",
@@ -153,8 +153,8 @@
       "status": "done",
       "provider": "gemini_free",
       "deliverable": "timeline/timeline.json",
-      "note": "Timeline Remotion v1.0 lista (7 escenas, 11 subtítulos)",
-      "updated_at": "2026-11-27T19:09:46.596559+00:00"
+      "note": "Timeline Remotion v1.0 lista (7 escenas, 9 subtítulos)",
+      "updated_at": "2026-11-27T20:10:05.919098+00:00"
     },
     "16_advertising_qa": {
       "id": "16_advertising_qa",
@@ -164,7 +164,7 @@
       "provider": "gemini_free",
       "deliverable": "qa/advertising_qa.json",
       "note": "Aprobado (9.3/10)",
-      "updated_at": "2026-11-27T19:09:46.598325+00:00"
+      "updated_at": "2026-11-27T20:10:05.923218+00:00"
     },
     "17_audiovisual_qa": {
       "id": "17_audiovisual_qa",
@@ -174,7 +174,7 @@
       "provider": "gemini_free",
       "deliverable": "qa/audiovisual_qa.json",
       "note": "Aprobado (30 FPS, safe-zone OK)",
-      "updated_at": "2026-11-27T19:09:46.600416+00:00"
+      "updated_at": "2026-11-27T20:10:05.926761+00:00"
     },
     "18_brand_safety": {
       "id": "18_brand_safety",
@@ -184,7 +184,7 @@
       "provider": "gemini_free",
       "deliverable": "qa/qa_report.json",
       "note": "Certificado listo para render en la nube",
-      "updated_at": "2026-11-27T19:09:46.602502+00:00"
+      "updated_at": "2026-11-27T20:10:05.929844+00:00"
     }
   },
   "deliverables": {

@@ -182,10 +182,12 @@ class VisualGenerationAgent(StudioAgent):
             agent_id=self.agent_id,
             system_prompt=self.load_skill_prompt(),
             user_prompt=(
-                f"Crea prompts cinematográficos en INGLÉS estilo Buzzy TVC-Ads (First Frame fotorrealista + Video Motion Prompt I2V) "
-                f"para el producto '{brand} {model_name}' en estas escenas: {scene_ids}.\n"
-                f"Reglas: estética comercial minimalista limpia en blancos y celeste, escena 'contrast_night' en exterior nocturno "
-                f"con destello de luz cálido, sin texto ni marcas de agua en la imagen.\n"
+                f"Crea prompts cinematográficos fotorrealistas en INGLÉS (estilo comercial oficial de marca tipo Ezviz C8c 4K TVC) "
+                f"para '{brand} {model_name}' en estas escenas: {scene_ids}.\n"
+                f"REGLAS VISUALES CLAVE:\n"
+                f"- Alternar planos cinematográficos REALES del producto instalado en su entorno cotidiano (ej: pared exterior beige soleada de casa moderna con sombras de árboles) "
+                f"con planos lifestyle de acción real (ej: familia llegando a la entrada de la casa con auto SUV moderno, escena nocturna nítida con luz cálida).\n"
+                f"- 100% fotografía cinematográfica full-bleed 9:16 real (NUNCA fondos blancos de catálogo, NUNCA texto, NUNCA dibujos ni watermarks).\n"
                 f"Devuelve un JSON con clave 'prompts' mapeando cada scene_id a {{'first_frame_prompt': str, 'video_motion_prompt': str}}."
             ),
             fallback={"prompts": default_prompts},
@@ -193,6 +195,7 @@ class VisualGenerationAgent(StudioAgent):
         prompt_map = llm_prompts.get("prompts", default_prompts) if isinstance(llm_prompts, dict) else default_prompts
 
         assets: list[dict[str, Any]] = []
+        last_good_kf = ""
         for idx, s in enumerate(sb["scenes"], start=1):
             sid = s["scene_id"]
             stype = s["scene_type"]
@@ -200,29 +203,16 @@ class VisualGenerationAgent(StudioAgent):
             ff_prompt = (pinfo or {}).get("first_frame_prompt") or default_prompts[sid]["first_frame_prompt"]
             vm_prompt = (pinfo or {}).get("video_motion_prompt") or default_prompts[sid]["video_motion_prompt"]
 
-            # Preserve real official DDR photo on macro hero_feature for 100% hardware fidelity;
-            # generate photorealistic Buzzy-style studio/environment Keyframes for lifestyle/night/intro scenes!
-            use_real_photo_only = stype == "hero_feature" and bool(s.get("reference_image_url"))
             is_outro = stype in ("outro_white", "cta")
-
             if is_outro:
+                # Outro reuses the last real lifestyle frame blurred behind the DDR brand logo (just like Ezviz C8c 4K!)
                 asset = {
                     "scene_id": sid,
-                    "source": "remotion_white_outro",
+                    "source": "remotion_blur_outro",
                     "url": "",
-                    "keyframe_rel_path": "",
-                    "is_full_bleed_keyframe": False,
+                    "keyframe_rel_path": last_good_kf,
+                    "is_full_bleed_keyframe": True,
                     "first_frame_prompt": "",
-                    "cost_usd": 0.0,
-                }
-            elif use_real_photo_only:
-                asset = {
-                    "scene_id": sid,
-                    "source": "ddr_official_photo",
-                    "url": s["reference_image_url"],
-                    "keyframe_rel_path": "",
-                    "is_full_bleed_keyframe": False,
-                    "first_frame_prompt": ff_prompt,
                     "cost_usd": 0.0,
                 }
             else:
@@ -232,14 +222,16 @@ class VisualGenerationAgent(StudioAgent):
                     out_path=kf_path,
                     width=768,
                     height=1344,
-                    seed=200 + idx,
+                    seed=300 + idx,
                     dry_run=dry_run,
                 )
                 rel_kf = f"assets/keyframe_{sid}.jpg" if kf_res.get("local_file") else ""
+                if rel_kf:
+                    last_good_kf = rel_kf
                 asset = {
                     "scene_id": sid,
                     "source": kf_res["provider"],
-                    "url": kf_res.get("url", ""),
+                    "url": s.get("reference_image_url", "") if not rel_kf else "",
                     "keyframe_rel_path": rel_kf,
                     "is_full_bleed_keyframe": True,
                     "first_frame_prompt": ff_prompt,
