@@ -2,6 +2,7 @@ import React from "react";
 import {
   AbsoluteFill,
   Img,
+  OffthreadVideo,
   interpolate,
   spring,
   useCurrentFrame,
@@ -124,8 +125,18 @@ const ProductStage: React.FC<ProductStageProps> = ({
         }}
       />
 
-      {/* Real Product Photo (100% visual fidelity — zero destructive filters) */}
-      {scene.mediaUrl ? (
+      {/* Real AI I2V Video Clip OR Full-Bleed Keyframe OR Official Product Photo */}
+      {scene.videoUrl ? (
+        <OffthreadVideo
+          src={scene.videoUrl}
+          muted
+          style={{
+            width: "100%",
+            height: "100%",
+            objectFit: "cover",
+          }}
+        />
+      ) : scene.mediaUrl ? (
         <div
           style={{
             width: "100%",
@@ -133,18 +144,22 @@ const ProductStage: React.FC<ProductStageProps> = ({
             display: "flex",
             alignItems: "center",
             justifyContent: "center",
-            padding: 28,
+            padding: scene.isFullBleedKeyframe ? 0 : 28,
             transform: cameraTransform,
           }}
         >
           <Img
             src={scene.mediaUrl}
             style={{
+              width: scene.isFullBleedKeyframe ? "100%" : undefined,
+              height: scene.isFullBleedKeyframe ? "100%" : undefined,
               maxWidth: "100%",
               maxHeight: "100%",
-              objectFit: "contain",
-              borderRadius: 16,
-              boxShadow: "0 24px 48px -18px rgba(0, 0, 0, 0.85)",
+              objectFit: scene.isFullBleedKeyframe ? "cover" : "contain",
+              borderRadius: scene.isFullBleedKeyframe ? 0 : 16,
+              boxShadow: scene.isFullBleedKeyframe
+                ? undefined
+                : "0 24px 48px -18px rgba(0, 0, 0, 0.85)",
             }}
           />
         </div>
