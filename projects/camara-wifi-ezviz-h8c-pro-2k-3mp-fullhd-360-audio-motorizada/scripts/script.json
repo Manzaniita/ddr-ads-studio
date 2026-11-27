@@ -1,0 +1,69 @@
+{
+  "beats": [
+    {
+      "beat": 1,
+      "start_sec": 0.0,
+      "end_sec": 2.5,
+      "type": "intro",
+      "voiceover": "Conocé la Ezviz H8c Pro 2K.",
+      "on_screen_text": "Conocé la Ezviz H8c Pro 2K",
+      "delivery_note": "Ágil, tono moderno."
+    },
+    {
+      "beat": 2,
+      "start_sec": 2.5,
+      "end_sec": 5.0,
+      "type": "hero_feature",
+      "voiceover": "Movimiento panorámico de 350°, inclinación 80°.",
+      "on_screen_text": "350° panorama, 80° inclinación",
+      "delivery_note": "Resaltar cifras técnicas."
+    },
+    {
+      "beat": 3,
+      "start_sec": 5.0,
+      "end_sec": 7.5,
+      "type": "design_install",
+      "voiceover": "Instala en minutos, diseño compacto.",
+      "on_screen_text": "Instalación rápida y compacta",
+      "delivery_note": "Fluido y directo."
+    },
+    {
+      "beat": 4,
+      "start_sec": 7.5,
+      "end_sec": 10.5,
+      "type": "smart_pip",
+      "voiceover": "Control inteligente, día y noche automático.",
+      "on_screen_text": "Control inteligente, día y noche",
+      "delivery_note": "Mostrar PiP en acción."
+    },
+    {
+      "beat": 5,
+      "start_sec": 10.5,
+      "end_sec": 13.5,
+      "type": "versatility",
+      "voiceover": "Visión nocturna hasta 30 metros.",
+      "on_screen_text": "30M visión nocturna",
+      "delivery_note": "Energía sostenida."
+    },
+    {
+      "beat": 6,
+      "start_sec": 13.5,
+      "end_sec": 16.5,
+      "type": "contrast_night",
+      "voiceover": "Brilla en la oscuridad, sin perder detalle.",
+      "on_screen_text": "Brilla en la oscuridad",
+      "delivery_note": "Contraste dramático."
+    },
+    {
+      "beat": 7,
+      "start_sec": 16.5,
+      "end_sec": 19.5,
+      "type": "outro_white",
+      "voiceover": "Consigue la tuya en DDR Computación.",
+      "on_screen_text": "DDR Computación · ddr.com.ar",
+      "delivery_note": "Cierre limpio y memorable."
+    }
+  ],
+  "duration_seconds": 19.5,
+  "full_voiceover": "Conocé la Ezviz H8c Pro 2K. Movimiento panorámico de 350°, inclinación 80°. Instala en minutos, diseño compacto. Control inteligente, día y noche automático. Visión nocturna hasta 30 metros. Brilla en la oscuridad, sin perder detalle. Consigue la tuya en DDR Computación."
+}

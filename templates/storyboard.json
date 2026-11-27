@@ -1,0 +1,29 @@
+{
+  "$schema": "https://ddr-ads-studio.local/schemas/storyboard.json",
+  "project_slug": "",
+  "concept": "",
+  "visual_style": "",
+  "color_palette": ["#090B10", "#38BDF8", "#F8FAFC"],
+  "total_duration_seconds": 30,
+  "scenes": [
+    {
+      "scene_id": "S01",
+      "start_sec": 0.0,
+      "end_sec": 3.0,
+      "duration_sec": 3.0,
+      "scene_type": "hook | product_reveal | demo | specs | comparison | cta",
+      "narrative_goal": "",
+      "shot_type": "macro | close_up | medium | wide | motion_graphic",
+      "camera_movement": "slow_push_in | orbital_tilt | whip_pan | static_precision",
+      "visual_description": "",
+      "product_fidelity_mode": "real_photo_animated | hybrid_compositing | ai_lifestyle_bg",
+      "reference_image_url": "",
+      "visual_prompt": "",
+      "lighting": "",
+      "on_screen_text": "",
+      "voiceover_line": "",
+      "audio_cue": "",
+      "transition_out": "cut | flash_clean | slide_fast | none"
+    }
+  ]
+}

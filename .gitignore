@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+.vite/
+.remotion/
+
+# Secrets & local state
+.env
+dashboard/.env
+*.db
+*.sqlite3
+logs/*.log
+
+# Large rendered media (keep demo JSONs, ignore heavy MP4s)
+projects/*/renders/*.mp4
+projects/*/delivery/*.mp4
+media/generated/*.mp4
+media/voice/*.mp3

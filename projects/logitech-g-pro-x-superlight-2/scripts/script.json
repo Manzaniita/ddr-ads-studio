@@ -1,0 +1,52 @@
+{
+  "project_slug": "logitech-g-pro-x-superlight-2",
+  "duration_seconds": 30,
+  "full_voiceover": "Tu setup está pidiendo este upgrade: Logitech G Pro X Superlight 2. Te presentamos Logitech G Pro X Superlight 2. Diseñado para rendir al máximo en cada sesión. Destaca por su Marca DDR Computación, Modelo Logitech G Pro X Superlight 2, Garantía Oficial en DDR Computación, pensado para que no pierdas ni un milisegundo. Precisión, durabilidad y respaldo real para llevar tu escritorio al siguiente nivel. Conseguilo hoy en ddr.com.ar con garantía oficial y envíos a todo el país.",
+  "beats": [
+    {
+      "beat": 1,
+      "start_sec": 0.0,
+      "end_sec": 3.0,
+      "type": "hook",
+      "voiceover": "Tu setup está pidiendo este upgrade: Logitech G Pro X Superlight 2.",
+      "on_screen_text": "Tu setup está pidiendo este upgrade: Logitech G Pro X Superlight 2.",
+      "delivery_note": "Firme, directo, pausa breve tras la primera frase."
+    },
+    {
+      "beat": 2,
+      "start_sec": 3.0,
+      "end_sec": 9.0,
+      "type": "product_reveal",
+      "voiceover": "Te presentamos Logitech G Pro X Superlight 2. Diseñado para rendir al máximo en cada sesión.",
+      "on_screen_text": "Logitech G Pro X Superlight 2",
+      "delivery_note": "Tono seguro y aspiracional."
+    },
+    {
+      "beat": 3,
+      "start_sec": 9.0,
+      "end_sec": 17.0,
+      "type": "specs",
+      "voiceover": "Destaca por su Marca DDR Computación, Modelo Logitech G Pro X Superlight 2, Garantía Oficial en DDR Computación, pensado para que no pierdas ni un milisegundo.",
+      "on_screen_text": "Especificaciones verificadas",
+      "delivery_note": "Ritmo ágil, enfatizando datos reales."
+    },
+    {
+      "beat": 4,
+      "start_sec": 17.0,
+      "end_sec": 24.0,
+      "type": "demo",
+      "voiceover": "Precisión, durabilidad y respaldo real para llevar tu escritorio al siguiente nivel.",
+      "on_screen_text": "Rendimiento real en tu setup",
+      "delivery_note": "Energía sostenida."
+    },
+    {
+      "beat": 5,
+      "start_sec": 24.0,
+      "end_sec": 30.0,
+      "type": "cta",
+      "voiceover": "Conseguilo hoy en ddr.com.ar con garantía oficial y envíos a todo el país.",
+      "on_screen_text": "ddr.com.ar · DDR Computación",
+      "delivery_note": "Cierre claro, convincente y memorable."
+    }
+  ]
+}

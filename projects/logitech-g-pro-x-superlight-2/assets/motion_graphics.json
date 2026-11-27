@@ -1,0 +1,17 @@
+{
+  "project_slug": "logitech-g-pro-x-superlight-2",
+  "engine": "Remotion 4 (Cloud Render via GitHub Actions)",
+  "spec_callouts": [
+    "Marca: DDR Computación",
+    "Modelo: Logitech G Pro X Superlight 2",
+    "Garantía: Oficial en DDR Computación"
+  ],
+  "effects": [
+    "specular_light_sweep",
+    "spring_scale_reveal",
+    "kinetic_captions_safe_zone"
+  ],
+  "brand_badge": "DDR Computación · ddr.com.ar",
+  "_deliverable": "assets/motion_graphics.json",
+  "_note": "3 callouts animados configurados"
+}

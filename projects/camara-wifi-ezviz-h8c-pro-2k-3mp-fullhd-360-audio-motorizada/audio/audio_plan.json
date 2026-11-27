@@ -1,0 +1,58 @@
+{
+  "project_slug": "camara-wifi-ezviz-h8c-pro-2k-3mp-fullhd-360-audio-motorizada",
+  "voice_direction": {
+    "provider": "edge-tts",
+    "voice_id": "es-AR-TomasNeural",
+    "status": "synthesized_cloud_ok"
+  },
+  "tracks": {
+    "A1_voice": {
+      "file": "C:\\Users\\PC\\Desktop\\ddr publicidad\\projects\\camara-wifi-ezviz-h8c-pro-2k-3mp-fullhd-360-audio-motorizada\\audio\\voiceover.mp3",
+      "gain_db": 0.0,
+      "lufs_target": -14
+    },
+    "A2_music": {
+      "mood": "modern_tech_uplift",
+      "bpm": 122,
+      "gain_db": -16.0,
+      "ducking_under_voice_db": -22.0,
+      "license": "CC0 / Royalty-Free Commercial"
+    },
+    "A3_sfx": [
+      {
+        "cue": "impact_clean",
+        "gain_db": -8.0
+      },
+      {
+        "cue": "ui_pop",
+        "gain_db": -8.0
+      },
+      {
+        "cue": "transition_sweep",
+        "gain_db": -8.0
+      },
+      {
+        "cue": "logo_sting",
+        "gain_db": -8.0
+      }
+    ],
+    "A4_ambience": {
+      "type": "dark_studio_air",
+      "gain_db": -28.0
+    },
+    "A5_foley": [
+      {
+        "cue": "hardware_tactile_click",
+        "gain_db": -10.0
+      }
+    ],
+    "A6_transitions": [
+      {
+        "cue": "clean_whoosh_cut",
+        "gain_db": -11.0
+      }
+    ]
+  },
+  "_deliverable": "audio/audio_plan.json",
+  "_note": "6 pistas A1–A6 (modern_tech_uplift, 122 BPM)"
+}

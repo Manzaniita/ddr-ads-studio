@@ -1,0 +1,30 @@
+{
+  "$schema": "https://ddr-ads-studio.local/schemas/qa_report.json",
+  "project_slug": "",
+  "overall_passed": true,
+  "overall_score": 9.2,
+  "advertising_qa": {
+    "passed": true,
+    "hook_strength": 9.0,
+    "retention_pacing": 9.2,
+    "cta_clarity": 9.5,
+    "notes": []
+  },
+  "audiovisual_qa": {
+    "passed": true,
+    "resolution_ok": true,
+    "fps_ok": true,
+    "audio_sync_ok": true,
+    "subtitles_safe_zone_ok": true,
+    "notes": []
+  },
+  "brand_safety_qa": {
+    "passed": true,
+    "unverified_claims_found": [],
+    "price_verified": true,
+    "product_identity_preserved": true,
+    "license_compliant": true,
+    "notes": []
+  },
+  "required_fixes": []
+}

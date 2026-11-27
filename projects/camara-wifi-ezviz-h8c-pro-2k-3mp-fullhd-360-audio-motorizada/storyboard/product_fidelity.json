@@ -1,0 +1,49 @@
+{
+  "project_slug": "camara-wifi-ezviz-h8c-pro-2k-3mp-fullhd-360-audio-motorizada",
+  "official_references_count": 6,
+  "strategy": "real_photo_remotion_first",
+  "protected_elements": [
+    "Logo del fabricante",
+    "Distribución de puertos/botones",
+    "Proporciones exactas"
+  ],
+  "scene_directives": [
+    {
+      "scene_id": "S01",
+      "mode": "real_photo_animated",
+      "approved_reference": "https://ddr.com.ar/wp-content/uploads/2026/10/D_NQ_NP_2X_922275-MLA79864696600_102024-F-965x1024.webp"
+    },
+    {
+      "scene_id": "S02",
+      "mode": "real_photo_animated",
+      "approved_reference": "https://ddr.com.ar/wp-content/uploads/2026/10/D_NQ_NP_2X_642218-MLA92443864964_092025-F-753x1024.webp"
+    },
+    {
+      "scene_id": "S03",
+      "mode": "real_photo_animated",
+      "approved_reference": "https://ddr.com.ar/wp-content/uploads/2026/10/D_NQ_NP_765286-MLA97462816033_112025-O.webp"
+    },
+    {
+      "scene_id": "S04",
+      "mode": "real_photo_animated",
+      "approved_reference": "https://ddr.com.ar/wp-content/uploads/2026/10/D_NQ_NP_2X_721673-MLA96154074482_102025-F-1024x899.webp"
+    },
+    {
+      "scene_id": "S05",
+      "mode": "real_photo_animated",
+      "approved_reference": "https://ddr.com.ar/wp-content/uploads/2026/10/D_NQ_NP_2X_945109-MLA79864593272_102024-F.webp"
+    },
+    {
+      "scene_id": "S06",
+      "mode": "real_photo_animated",
+      "approved_reference": "https://ddr.com.ar/wp-content/uploads/2026/10/D_NQ_NP_2X_641577-MLA79864620162_102024-F-1024x521.webp"
+    },
+    {
+      "scene_id": "S07",
+      "mode": "real_photo_animated",
+      "approved_reference": "https://ddr.com.ar/wp-content/uploads/2026/10/D_NQ_NP_2X_922275-MLA79864696600_102024-F-965x1024.webp"
+    }
+  ],
+  "_deliverable": "storyboard/product_fidelity.json",
+  "_note": "Fidelidad protegida (6 refs oficiales)"
+}

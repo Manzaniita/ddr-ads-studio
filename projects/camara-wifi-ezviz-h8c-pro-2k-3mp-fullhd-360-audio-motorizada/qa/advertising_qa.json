@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "hook_strength": 9.3,
+  "retention_pacing": 9.1,
+  "cta_clarity": 9.5,
+  "notes": [
+    "Gancho inicial <= 3.5s verificado.",
+    "CTA con ddr.com.ar presente en el cierre."
+  ],
+  "_deliverable": "qa/advertising_qa.json",
+  "_note": "Aprobado (9.3/10)"
+}

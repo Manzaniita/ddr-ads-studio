@@ -1,0 +1,264 @@
+{
+  "version": "1.0",
+  "campaignId": "logitech-g-pro-x-superlight-2",
+  "fps": 30,
+  "durationSec": 30,
+  "format": "9:16",
+  "brand": {
+    "name": "DDR Computación",
+    "tagline": "Hardware & Gaming · Garantía Oficial",
+    "accentColor": "#38BDF8",
+    "secondaryAccent": "#2563EB",
+    "backgroundColor": "#090B10",
+    "logoText": "DDR",
+    "handle": "@ddrcomputacion",
+    "website": "ddr.com.ar"
+  },
+  "product": {
+    "sku": "LOGITECH-G-PRO-X",
+    "name": "Logitech G Pro X Superlight 2",
+    "brand": "DDR Computación",
+    "category": "Tecnología & Hardware",
+    "priceArs": 0,
+    "installments": "Cuotas sin interés · Envíos a todo el país",
+    "url": "https://ddr.com.ar/producto/logitech-g-pro-x-superlight-2",
+    "verifiedSpecs": [
+      {
+        "label": "Marca",
+        "value": "DDR Computación",
+        "accent": true
+      },
+      {
+        "label": "Modelo",
+        "value": "Logitech G Pro X Superlight 2",
+        "accent": false
+      },
+      {
+        "label": "Garantía",
+        "value": "Oficial en DDR Computación",
+        "accent": false
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01",
+      "type": "hook",
+      "startSec": 0.0,
+      "durationSec": 3.0,
+      "headline": "Tu setup está pidiendo este upgrade: Logitech G Pro X Superlight 2.",
+      "subheadline": "",
+      "mediaUrl": "https://image.pollinations.ai/prompt/Ultra%20clean%20commercial%20studio%20product%20shot%20of%20Logitech%20G%20Pro%20X%20Superlight%202%2C%20dark%20obsidian%20desk%2C%20subtle%20cyan%20rim%20light%2C%20commercial%20tech%20photography?width=1080&height=1920&seed=101&model=flux&nologo=true",
+      "mediaFallbackLabel": "Logitech G Pro X Superlight 2",
+      "specs": [],
+      "cameraMotion": "ken_burns_in",
+      "transition": "cut",
+      "ctaText": null,
+      "ctaSubtext": null
+    },
+    {
+      "id": "S02",
+      "type": "product_reveal",
+      "startSec": 3.0,
+      "durationSec": 6.0,
+      "headline": "Logitech G Pro X Superlight 2",
+      "subheadline": "DDR Computación",
+      "mediaUrl": "https://image.pollinations.ai/prompt/Ultra%20clean%20commercial%20studio%20product%20shot%20of%20Logitech%20G%20Pro%20X%20Superlight%202%2C%20dark%20obsidian%20desk%2C%20subtle%20cyan%20rim%20light%2C%20commercial%20tech%20photography?width=1080&height=1920&seed=102&model=flux&nologo=true",
+      "mediaFallbackLabel": "Logitech G Pro X Superlight 2",
+      "specs": [],
+      "cameraMotion": "tilt_3d",
+      "transition": "cut",
+      "ctaText": null,
+      "ctaSubtext": null
+    },
+    {
+      "id": "S03",
+      "type": "specs",
+      "startSec": 9.0,
+      "durationSec": 8.0,
+      "headline": "Especificaciones verificadas",
+      "subheadline": "",
+      "mediaUrl": "https://image.pollinations.ai/prompt/Ultra%20clean%20commercial%20studio%20product%20shot%20of%20Logitech%20G%20Pro%20X%20Superlight%202%2C%20dark%20obsidian%20desk%2C%20subtle%20cyan%20rim%20light%2C%20commercial%20tech%20photography?width=1080&height=1920&seed=103&model=flux&nologo=true",
+      "mediaFallbackLabel": "Logitech G Pro X Superlight 2",
+      "specs": [
+        {
+          "label": "Marca",
+          "value": "DDR Computación",
+          "accent": true
+        },
+        {
+          "label": "Modelo",
+          "value": "Logitech G Pro X Superlight 2",
+          "accent": false
+        },
+        {
+          "label": "Garantía",
+          "value": "Oficial en DDR Computación",
+          "accent": false
+        }
+      ],
+      "cameraMotion": "pan_right",
+      "transition": "cut",
+      "ctaText": null,
+      "ctaSubtext": null
+    },
+    {
+      "id": "S04",
+      "type": "demo",
+      "startSec": 17.0,
+      "durationSec": 7.0,
+      "headline": "Rendimiento real en tu setup",
+      "subheadline": "",
+      "mediaUrl": "https://image.pollinations.ai/prompt/Ultra%20clean%20commercial%20studio%20product%20shot%20of%20Logitech%20G%20Pro%20X%20Superlight%202%2C%20dark%20obsidian%20desk%2C%20subtle%20cyan%20rim%20light%2C%20commercial%20tech%20photography?width=1080&height=1920&seed=104&model=flux&nologo=true",
+      "mediaFallbackLabel": "Logitech G Pro X Superlight 2",
+      "specs": [],
+      "cameraMotion": "ken_burns_out",
+      "transition": "cut",
+      "ctaText": null,
+      "ctaSubtext": null
+    },
+    {
+      "id": "S05",
+      "type": "cta",
+      "startSec": 24.0,
+      "durationSec": 6.0,
+      "headline": "ddr.com.ar · DDR Computación",
+      "subheadline": "",
+      "mediaUrl": "https://image.pollinations.ai/prompt/Ultra%20clean%20commercial%20studio%20product%20shot%20of%20Logitech%20G%20Pro%20X%20Superlight%202%2C%20dark%20obsidian%20desk%2C%20subtle%20cyan%20rim%20light%2C%20commercial%20tech%20photography?width=1080&height=1920&seed=105&model=flux&nologo=true",
+      "mediaFallbackLabel": "Logitech G Pro X Superlight 2",
+      "specs": [],
+      "cameraMotion": "static",
+      "transition": "fade",
+      "ctaText": "Conseguilo hoy en ddr.com.ar",
+      "ctaSubtext": "Garantía oficial · Envíos a todo el país"
+    }
+  ],
+  "subtitles": [
+    {
+      "id": "sub_1",
+      "startSec": 0.2,
+      "endSec": 1.74,
+      "text": "Tu setup está pidiendo"
+    },
+    {
+      "id": "sub_2",
+      "startSec": 1.74,
+      "endSec": 3.28,
+      "text": "este upgrade: Logitech G"
+    },
+    {
+      "id": "sub_3",
+      "startSec": 3.28,
+      "endSec": 4.82,
+      "text": "Pro X Superlight 2."
+    },
+    {
+      "id": "sub_4",
+      "startSec": 4.82,
+      "endSec": 6.35,
+      "text": "Te presentamos Logitech G"
+    },
+    {
+      "id": "sub_5",
+      "startSec": 6.35,
+      "endSec": 7.89,
+      "text": "Pro X Superlight 2."
+    },
+    {
+      "id": "sub_6",
+      "startSec": 7.89,
+      "endSec": 9.43,
+      "text": "Diseñado para rendir al"
+    },
+    {
+      "id": "sub_7",
+      "startSec": 9.43,
+      "endSec": 10.97,
+      "text": "máximo en cada sesión."
+    },
+    {
+      "id": "sub_8",
+      "startSec": 10.97,
+      "endSec": 12.51,
+      "text": "Destaca por su Marca"
+    },
+    {
+      "id": "sub_9",
+      "startSec": 12.51,
+      "endSec": 14.05,
+      "text": "DDR Computación, Modelo Logitech"
+    },
+    {
+      "id": "sub_10",
+      "startSec": 14.05,
+      "endSec": 15.58,
+      "text": "G Pro X Superlight"
+    },
+    {
+      "id": "sub_11",
+      "startSec": 15.58,
+      "endSec": 17.12,
+      "text": "2, Garantía Oficial en"
+    },
+    {
+      "id": "sub_12",
+      "startSec": 17.12,
+      "endSec": 18.66,
+      "text": "DDR Computación, pensado para"
+    },
+    {
+      "id": "sub_13",
+      "startSec": 18.66,
+      "endSec": 20.2,
+      "text": "que no pierdas ni"
+    },
+    {
+      "id": "sub_14",
+      "startSec": 20.2,
+      "endSec": 21.74,
+      "text": "un milisegundo. Precisión, durabilidad"
+    },
+    {
+      "id": "sub_15",
+      "startSec": 21.74,
+      "endSec": 23.28,
+      "text": "y respaldo real para"
+    },
+    {
+      "id": "sub_16",
+      "startSec": 23.28,
+      "endSec": 24.82,
+      "text": "llevar tu escritorio al"
+    },
+    {
+      "id": "sub_17",
+      "startSec": 24.82,
+      "endSec": 26.35,
+      "text": "siguiente nivel. Conseguilo hoy"
+    },
+    {
+      "id": "sub_18",
+      "startSec": 26.35,
+      "endSec": 27.89,
+      "text": "en ddr.com.ar con garantía"
+    },
+    {
+      "id": "sub_19",
+      "startSec": 27.89,
+      "endSec": 29.43,
+      "text": "oficial y envíos a"
+    },
+    {
+      "id": "sub_20",
+      "startSec": 29.43,
+      "endSec": 30.58,
+      "text": "todo el país."
+    }
+  ],
+  "audio": {
+    "voiceoverUrl": "",
+    "musicUrl": "",
+    "musicVolume": 0.25,
+    "voiceoverVolume": 1.0
+  }
+}

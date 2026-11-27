@@ -1,0 +1,16 @@
+{
+  "project_slug": "camara-wifi-ezviz-h8c-pro-2k-3mp-fullhd-360-audio-motorizada",
+  "source_url": "https://ddr.com.ar/producto/camara-wifi-ezviz-h8c-pro-2k-3mp-fullhd-360-audio-motorizada/",
+  "pipeline_name": "product_ad_30s",
+  "duration_seconds": 30,
+  "formats": [
+    "9:16",
+    "1:1",
+    "16:9"
+  ],
+  "budget_cap_usd": 0.0,
+  "render_target": "github_actions",
+  "policy": "Cloud-First / $0 / 0% carga en PC local / Cero alucinación técnica",
+  "_deliverable": "research/production_plan.json",
+  "_note": "Plan aprobado (30s, $0 cap)"
+}

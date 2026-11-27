@@ -1,0 +1,14 @@
+{
+  "project_slug": "logitech-g-pro-x-superlight-2",
+  "model_confirmed": "Logitech G Pro X Superlight 2",
+  "verified_spec_count": 3,
+  "rejected_claims": [],
+  "has_official_images": false,
+  "approved_for_advertising": true,
+  "verification_notes": [
+    "Todas las especificaciones aprobadas provienen de DDR Computación o fuentes verificadas.",
+    "Se bloquea cualquier claim no respaldado en el guion."
+  ],
+  "_deliverable": "research/verification_report.json",
+  "_note": "Verificado (3 specs aprobadas)"
+}

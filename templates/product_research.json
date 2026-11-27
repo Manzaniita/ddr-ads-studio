@@ -1,0 +1,47 @@
+{
+  "$schema": "https://ddr-ads-studio.local/schemas/product_research.json",
+  "source_url": "https://ddr.com.ar/producto/ejemplo",
+  "slug": "ejemplo-producto",
+  "brand": "",
+  "model": "",
+  "sku": "",
+  "category": "",
+  "price_ars": null,
+  "currency": "ARS",
+  "stock_status": "unknown",
+  "verified_specs": [
+    {
+      "label": "",
+      "value": "",
+      "source": "ddr_store | manufacturer",
+      "verified": true
+    }
+  ],
+  "unverified_claims": [],
+  "real_benefits": [],
+  "target_audience": [],
+  "problems_solved": [],
+  "differentiators": [],
+  "limitations": [],
+  "visual_characteristics": {
+    "colors": [],
+    "materials": [],
+    "key_angles": [],
+    "logo_positions": []
+  },
+  "reference_images": [
+    {
+      "url": "",
+      "source": "ddr_store",
+      "is_official": true,
+      "angle": "hero"
+    }
+  ],
+  "sources": [
+    {
+      "title": "",
+      "url": "",
+      "tier": "ddr_store | manufacturer | distributor | review"
+    }
+  ]
+}

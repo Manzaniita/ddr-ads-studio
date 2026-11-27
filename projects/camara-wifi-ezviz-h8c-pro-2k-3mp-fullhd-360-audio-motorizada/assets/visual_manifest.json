@@ -1,0 +1,168 @@
+{
+  "project_slug": "camara-wifi-ezviz-h8c-pro-2k-3mp-fullhd-360-audio-motorizada",
+  "pipeline_style": "buzzy_keyframe_to_i2v_cloud",
+  "assets": [
+    {
+      "scene_id": "S01",
+      "source": "pollinations",
+      "url": "https://image.pollinations.ai/prompt/Ultra-realistic%20close-up%20of%20the%20Ezviz%20H8c%20Pro%202K%20camera%2C%20sleek%20matte%20black%20body%2C%20minimalistic%20white%20background%2C%20soft%20studio%20lighting%2C%20shallow%20depth%20of%20field%2C%20crisp%20focus%20on%20the%20camera%20lens%2C%20subtle%20reflection%2C%20no%20text%2C%20no%20watermark?width=768&height=1344&seed=201&model=flux&nologo=true&enhance=true",
+      "keyframe_rel_path": "assets/keyframe_S01.jpg",
+      "is_full_bleed_keyframe": true,
+      "first_frame_prompt": "Ultra-realistic close-up of the Ezviz H8c Pro 2K camera, sleek matte black body, minimalistic white background, soft studio lighting, shallow depth of field, crisp focus on the camera lens, subtle reflection, no text, no watermark",
+      "status": "downloaded_cloud_ok",
+      "cost_usd": 0.0,
+      "video_clip_rel_path": "",
+      "video_plan": {
+        "scene_id": "S01",
+        "scene_type": "intro",
+        "requires_i2v": true,
+        "first_frame_file": "assets/keyframe_S01.jpg",
+        "video_motion_prompt": "Smooth 2-second pan from top to bottom revealing the camera's 2K sensor, subtle lens flare, white and light blue color grading, cinematic vibe, no text",
+        "duration_sec": 2,
+        "aspect_ratio": "9:16",
+        "cloud_i2v_engine": "colab_ltx_video_free",
+        "estimated_cost_usd": 0.0,
+        "local_gpu_required": false
+      }
+    },
+    {
+      "scene_id": "S02",
+      "source": "ddr_official_photo",
+      "url": "https://ddr.com.ar/wp-content/uploads/2026/10/D_NQ_NP_2X_642218-MLA92443864964_092025-F-753x1024.webp",
+      "keyframe_rel_path": "",
+      "is_full_bleed_keyframe": false,
+      "first_frame_prompt": "Wide-angle shot of the Ezviz H8c Pro 2K mounted on a modern wall, 350° panoramic view, 80° tilt, minimalistic white and sky blue background, high dynamic range, no text",
+      "cost_usd": 0.0,
+      "video_clip_rel_path": "",
+      "video_plan": {
+        "scene_id": "S02",
+        "scene_type": "hero_feature",
+        "requires_i2v": true,
+        "first_frame_file": "",
+        "video_motion_prompt": "Dynamic 3-second 360° rotation around the camera showcasing 350° field of view, smooth tilt up 80°, cinematic lighting, white and light blue palette, no text",
+        "duration_sec": 2,
+        "aspect_ratio": "9:16",
+        "cloud_i2v_engine": "colab_ltx_video_free",
+        "estimated_cost_usd": 0.0,
+        "local_gpu_required": false
+      }
+    },
+    {
+      "scene_id": "S03",
+      "source": "pollinations",
+      "url": "https://image.pollinations.ai/prompt/Compact%20installation%20scene%2C%20Ezviz%20H8c%20Pro%202K%20being%20installed%20on%20a%20sleek%20wall%20mount%2C%20minimalistic%20white%20background%2C%20light%20blue%20accents%2C%20close-up%20on%20mounting%20hardware%2C%20no%20text?width=768&height=1344&seed=203&model=flux&nologo=true&enhance=true",
+      "keyframe_rel_path": "",
+      "is_full_bleed_keyframe": true,
+      "first_frame_prompt": "Compact installation scene, Ezviz H8c Pro 2K being installed on a sleek wall mount, minimalistic white background, light blue accents, close-up on mounting hardware, no text",
+      "status": "remote_url_fallback",
+      "cost_usd": 0.0,
+      "video_clip_rel_path": "",
+      "video_plan": {
+        "scene_id": "S03",
+        "scene_type": "design_install",
+        "requires_i2v": true,
+        "first_frame_file": "",
+        "video_motion_prompt": "Fast 2-second montage of installation steps, quick cuts, camera moving from wall to camera, minimalistic aesthetic, white and light blue, no text",
+        "duration_sec": 2,
+        "aspect_ratio": "9:16",
+        "cloud_i2v_engine": "colab_ltx_video_free",
+        "estimated_cost_usd": 0.0,
+        "local_gpu_required": false
+      }
+    },
+    {
+      "scene_id": "S04",
+      "source": "pollinations",
+      "url": "https://image.pollinations.ai/prompt/Smart%20PIP%20interface%20on%20a%20smartphone%20screen%2C%20Ezviz%20H8c%20Pro%202K%20live%20feed%2C%20minimalistic%20white%20background%2C%20light%20blue%20UI%20elements%2C%20no%20text?width=768&height=1344&seed=204&model=flux&nologo=true&enhance=true",
+      "keyframe_rel_path": "",
+      "is_full_bleed_keyframe": true,
+      "first_frame_prompt": "Smart PIP interface on a smartphone screen, Ezviz H8c Pro 2K live feed, minimalistic white background, light blue UI elements, no text",
+      "status": "remote_url_fallback",
+      "cost_usd": 0.0,
+      "video_clip_rel_path": "",
+      "video_plan": {
+        "scene_id": "S04",
+        "scene_type": "smart_pip",
+        "requires_i2v": true,
+        "first_frame_file": "",
+        "video_motion_prompt": "Animated 3-second transition showing day and night feed switching, smooth fade, bright daylight to night mode, minimalistic, white and light blue, no text",
+        "duration_sec": 3,
+        "aspect_ratio": "9:16",
+        "cloud_i2v_engine": "colab_ltx_video_free",
+        "estimated_cost_usd": 0.0,
+        "local_gpu_required": false
+      }
+    },
+    {
+      "scene_id": "S05",
+      "source": "pollinations",
+      "url": "https://image.pollinations.ai/prompt/Night%20vision%20mode%2C%2030m%20range%2C%20camera%20pointing%20outdoors%2C%20minimalistic%20white%20background%2C%20subtle%20blue%20glow%2C%20no%20text?width=768&height=1344&seed=205&model=flux&nologo=true&enhance=true",
+      "keyframe_rel_path": "",
+      "is_full_bleed_keyframe": true,
+      "first_frame_prompt": "Night vision mode, 30m range, camera pointing outdoors, minimalistic white background, subtle blue glow, no text",
+      "status": "remote_url_fallback",
+      "cost_usd": 0.0,
+      "video_clip_rel_path": "",
+      "video_plan": {
+        "scene_id": "S05",
+        "scene_type": "versatility",
+        "requires_i2v": true,
+        "first_frame_file": "",
+        "video_motion_prompt": "Slow 2-second zoom out from camera to reveal 30m night vision range, subtle light beams, white and light blue, no text",
+        "duration_sec": 3,
+        "aspect_ratio": "9:16",
+        "cloud_i2v_engine": "colab_ltx_video_free",
+        "estimated_cost_usd": 0.0,
+        "local_gpu_required": false
+      }
+    },
+    {
+      "scene_id": "S06",
+      "source": "pollinations",
+      "url": "https://image.pollinations.ai/prompt/Exterior%20night%20scene%2C%20Ezviz%20H8c%20Pro%202K%20illuminated%20by%20warm%20light%2C%20minimalistic%20white%20background%2C%20subtle%20blue%20accents%2C%20no%20text?width=768&height=1344&seed=206&model=flux&nologo=true&enhance=true",
+      "keyframe_rel_path": "",
+      "is_full_bleed_keyframe": true,
+      "first_frame_prompt": "Exterior night scene, Ezviz H8c Pro 2K illuminated by warm light, minimalistic white background, subtle blue accents, no text",
+      "status": "remote_url_fallback",
+      "cost_usd": 0.0,
+      "video_clip_rel_path": "",
+      "video_plan": {
+        "scene_id": "S06",
+        "scene_type": "contrast_night",
+        "requires_i2v": true,
+        "first_frame_file": "",
+        "video_motion_prompt": "Nighttime 3-second cinematic shot, warm light halo, camera tracking, minimalistic white and light blue, no text",
+        "duration_sec": 3,
+        "aspect_ratio": "9:16",
+        "cloud_i2v_engine": "colab_ltx_video_free",
+        "estimated_cost_usd": 0.0,
+        "local_gpu_required": false
+      }
+    },
+    {
+      "scene_id": "S07",
+      "source": "remotion_white_outro",
+      "url": "",
+      "keyframe_rel_path": "",
+      "is_full_bleed_keyframe": false,
+      "first_frame_prompt": "",
+      "cost_usd": 0.0,
+      "video_clip_rel_path": "",
+      "video_plan": {
+        "scene_id": "S07",
+        "scene_type": "outro_white",
+        "requires_i2v": false,
+        "first_frame_file": "",
+        "video_motion_prompt": "Slow fade to black, no text",
+        "duration_sec": 3,
+        "aspect_ratio": "9:16",
+        "cloud_i2v_engine": "colab_ltx_video_free",
+        "estimated_cost_usd": 0.0,
+        "local_gpu_required": false
+      }
+    }
+  ],
+  "total_cost_usd": 0.0,
+  "_deliverable": "assets/visual_manifest.json",
+  "_note": "7 Keyframes estilo Buzzy + prompts I2V listos ($0, 0% GPU local)"
+}

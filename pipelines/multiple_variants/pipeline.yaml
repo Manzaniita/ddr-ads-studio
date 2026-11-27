@@ -1,0 +1,18 @@
+name: multiple_variants
+label: "Pack Multi-Variante (3 Hooks A/B + 9:16 + 1:1 + 16:9)"
+duration_seconds: 30
+formats: ["9:16", "1:1", "16:9"]
+hook_variants: 3
+budget_cap_usd: 0.00
+render_target: github_actions
+stages:
+  - phase: 1_planning
+    agents: [01_executive_director, 02_product_intelligence, 03_source_verification, 04_marketing_strategist, 05_hook_specialist, 06_creative_director, 07_copywriter_script, 08_storyboard]
+  - phase: 2_visual_plan
+    agents: [09_product_fidelity, 10_cinematography, 11_visual_generation, 12_motion_graphics]
+  - phase: 3_audio
+    agents: [13_voice_director, 14_sound_design]
+  - phase: 4_editing
+    agents: [15_video_editor]
+  - phase: 5_qa
+    agents: [16_advertising_qa, 17_audiovisual_qa, 18_brand_safety]

@@ -1,0 +1,76 @@
+name: DDR Ads Studio — Cloud Render (0% Local PC Load)
+
+on:
+  workflow_dispatch:
+    inputs:
+      project_slug:
+        description: "Slug del proyecto en projects/<slug>"
+        required: true
+        default: "demo-mouse-gamer"
+      compositions:
+        description: "Composiciones separadas por coma (DDRAdVertical,DDRAdSquare,DDRAdLandscape,DDRAdShort15s)"
+        required: false
+        default: "DDRAdVertical,DDRAdSquare"
+
+jobs:
+  cloud-render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout DDR Ads Studio
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+          cache-dependency-path: render_engine/package-lock.json
+
+      - name: Install FFmpeg on Cloud Runner
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Install Remotion Engine Dependencies
+        working-directory: render_engine
+        run: npm ci || npm install
+
+      - name: Render Video Compositions in Cloud
+        working-directory: render_engine
+        env:
+          PROJECT_SLUG: ${{ github.event.inputs.project_slug }}
+          COMPOSITIONS: ${{ github.event.inputs.compositions }}
+        run: |
+          mkdir -p "../projects/${PROJECT_SLUG}/renders"
+          IFS=',' read -ra COMP_ARRAY <<< "$COMPOSITIONS"
+          for COMP in "${COMP_ARRAY[@]}"; do
+            COMP_TRIMMED=$(echo "$COMP" | xargs)
+            echo "Rendering ${COMP_TRIMMED} for ${PROJECT_SLUG}..."
+            node scripts/render-from-json.mjs \
+              --timeline "../projects/${PROJECT_SLUG}/timeline/timeline.json" \
+              --composition "${COMP_TRIMMED}" \
+              --out "../projects/${PROJECT_SLUG}/renders/${PROJECT_SLUG}_${COMP_TRIMMED}.mp4"
+          done
+
+      - name: Normalize Audio & Mobile Optimization (FFmpeg)
+        env:
+          PROJECT_SLUG: ${{ github.event.inputs.project_slug }}
+        run: |
+          mkdir -p "projects/${PROJECT_SLUG}/delivery"
+          for f in projects/${PROJECT_SLUG}/renders/*.mp4; do
+            base=$(basename "$f")
+            ffmpeg -y -i "$f" \
+              -c:v libx264 -preset fast -crf 20 -pix_fmt yuv420p \
+              -movflags +faststart \
+              -c:a aac -b:a 192k \
+              "projects/${PROJECT_SLUG}/delivery/${base}"
+          done
+
+      - name: Upload Rendered Ads as Downloadable Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: ddr-ad-${{ github.event.inputs.project_slug }}
+          path: |
+            projects/${{ github.event.inputs.project_slug }}/delivery/*.mp4
+            projects/${{ github.event.inputs.project_slug }}/scripts/*.srt
+            projects/${{ github.event.inputs.project_slug }}/qa/*.json
+          retention-days: 14

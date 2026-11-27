@@ -1,0 +1,306 @@
+{
+  "version": "1.0",
+  "campaignId": "camara-wifi-ezviz-h8c-pro-2k-3mp-fullhd-360-audio-motorizada",
+  "fps": 30,
+  "durationSec": 19.5,
+  "format": "9:16",
+  "brand": {
+    "name": "DDR Computación",
+    "tagline": "Hardware & Gaming · Garantía Oficial",
+    "accentColor": "#0284C7",
+    "secondaryAccent": "#38BDF8",
+    "backgroundColor": "#F8FAFC",
+    "logoText": "DDR",
+    "handle": "@ddrcomputacion",
+    "website": "ddr.com.ar"
+  },
+  "product": {
+    "sku": "r202399",
+    "name": "Camara Wifi Ezviz H8c Pro 2k 3mp Fullhd 360 Audio Motorizada Exterior",
+    "brand": "Ezviz",
+    "category": "peripheral",
+    "priceArs": 104998,
+    "installments": "Cuotas sin interés · Envíos a todo el país",
+    "url": "https://ddr.com.ar/producto/camara-wifi-ezviz-h8c-pro-2k-3mp-fullhd-360-audio-motorizada/",
+    "verifiedSpecs": [
+      {
+        "label": "Movimiento panorámico",
+        "value": "350°, Inclinación: 80°",
+        "accent": true
+      },
+      {
+        "label": "Día y noche",
+        "value": "Filtro de paso infrarrojo con cambio automático",
+        "accent": false
+      },
+      {
+        "label": "Alcance de la visión nocturna mediante infrarrojos",
+        "value": "30M",
+        "accent": false
+      },
+      {
+        "label": "Compresión de vídeo",
+        "value": "H.265/H.264",
+        "accent": false
+      }
+    ]
+  },
+  "scenes": [
+    {
+      "id": "S01",
+      "type": "intro",
+      "startSec": 0.0,
+      "durationSec": 2.5,
+      "headline": "Conocé la Ezviz H8c Pro 2K",
+      "subheadline": "Ezviz",
+      "mediaUrl": "assets/keyframe_S01.jpg",
+      "videoUrl": "",
+      "isFullBleedKeyframe": true,
+      "mediaFallbackLabel": "Camara Wifi Ezviz H8c Pro 2k 3mp Fullhd 360 Audio Motorizada Exterior",
+      "specs": [],
+      "cameraMotion": "ken_burns_in",
+      "transition": "cut",
+      "pipEnabled": false,
+      "lensFlareEnabled": false,
+      "themeMode": "clean_light",
+      "ctaText": null,
+      "ctaSubtext": null
+    },
+    {
+      "id": "S02",
+      "type": "hero_feature",
+      "startSec": 2.5,
+      "durationSec": 2.5,
+      "headline": "350° panorama, 80° inclinación",
+      "subheadline": "",
+      "mediaUrl": "https://ddr.com.ar/wp-content/uploads/2026/10/D_NQ_NP_2X_642218-MLA92443864964_092025-F-753x1024.webp",
+      "videoUrl": "",
+      "isFullBleedKeyframe": false,
+      "mediaFallbackLabel": "Camara Wifi Ezviz H8c Pro 2k 3mp Fullhd 360 Audio Motorizada Exterior",
+      "specs": [
+        {
+          "label": "Movimiento panorámico",
+          "value": "350°, Inclinación: 80°",
+          "accent": true
+        },
+        {
+          "label": "Día y noche",
+          "value": "Filtro de paso infrarrojo con cambio automático",
+          "accent": false
+        },
+        {
+          "label": "Alcance de la visión nocturna mediante infrarrojos",
+          "value": "30M",
+          "accent": false
+        },
+        {
+          "label": "Compresión de vídeo",
+          "value": "H.265/H.264",
+          "accent": false
+        }
+      ],
+      "cameraMotion": "ken_burns_in",
+      "transition": "cut",
+      "pipEnabled": false,
+      "lensFlareEnabled": false,
+      "themeMode": "clean_light",
+      "ctaText": null,
+      "ctaSubtext": null
+    },
+    {
+      "id": "S03",
+      "type": "design_install",
+      "startSec": 5.0,
+      "durationSec": 2.5,
+      "headline": "Instalación rápida y compacta",
+      "subheadline": "",
+      "mediaUrl": "https://image.pollinations.ai/prompt/Compact%20installation%20scene%2C%20Ezviz%20H8c%20Pro%202K%20being%20installed%20on%20a%20sleek%20wall%20mount%2C%20minimalistic%20white%20background%2C%20light%20blue%20accents%2C%20close-up%20on%20mounting%20hardware%2C%20no%20text?width=768&height=1344&seed=203&model=flux&nologo=true&enhance=true",
+      "videoUrl": "",
+      "isFullBleedKeyframe": true,
+      "mediaFallbackLabel": "Camara Wifi Ezviz H8c Pro 2k 3mp Fullhd 360 Audio Motorizada Exterior",
+      "specs": [],
+      "cameraMotion": "tilt_3d",
+      "transition": "cut",
+      "pipEnabled": false,
+      "lensFlareEnabled": false,
+      "themeMode": "clean_light",
+      "ctaText": null,
+      "ctaSubtext": null
+    },
+    {
+      "id": "S04",
+      "type": "smart_pip",
+      "startSec": 7.5,
+      "durationSec": 3.0,
+      "headline": "Control inteligente, día y noche",
+      "subheadline": "",
+      "mediaUrl": "https://image.pollinations.ai/prompt/Smart%20PIP%20interface%20on%20a%20smartphone%20screen%2C%20Ezviz%20H8c%20Pro%202K%20live%20feed%2C%20minimalistic%20white%20background%2C%20light%20blue%20UI%20elements%2C%20no%20text?width=768&height=1344&seed=204&model=flux&nologo=true&enhance=true",
+      "videoUrl": "",
+      "isFullBleedKeyframe": true,
+      "mediaFallbackLabel": "Camara Wifi Ezviz H8c Pro 2k 3mp Fullhd 360 Audio Motorizada Exterior",
+      "specs": [],
+      "cameraMotion": "ken_burns_in",
+      "transition": "cut",
+      "pipEnabled": true,
+      "lensFlareEnabled": false,
+      "themeMode": "clean_light",
+      "ctaText": null,
+      "ctaSubtext": null
+    },
+    {
+      "id": "S05",
+      "type": "versatility",
+      "startSec": 10.5,
+      "durationSec": 3.0,
+      "headline": "30M visión nocturna",
+      "subheadline": "",
+      "mediaUrl": "https://image.pollinations.ai/prompt/Night%20vision%20mode%2C%2030m%20range%2C%20camera%20pointing%20outdoors%2C%20minimalistic%20white%20background%2C%20subtle%20blue%20glow%2C%20no%20text?width=768&height=1344&seed=205&model=flux&nologo=true&enhance=true",
+      "videoUrl": "",
+      "isFullBleedKeyframe": true,
+      "mediaFallbackLabel": "Camara Wifi Ezviz H8c Pro 2k 3mp Fullhd 360 Audio Motorizada Exterior",
+      "specs": [
+        {
+          "label": "Movimiento panorámico",
+          "value": "350°, Inclinación: 80°",
+          "accent": true
+        },
+        {
+          "label": "Día y noche",
+          "value": "Filtro de paso infrarrojo con cambio automático",
+          "accent": false
+        },
+        {
+          "label": "Alcance de la visión nocturna mediante infrarrojos",
+          "value": "30M",
+          "accent": false
+        },
+        {
+          "label": "Compresión de vídeo",
+          "value": "H.265/H.264",
+          "accent": false
+        }
+      ],
+      "cameraMotion": "pan_right",
+      "transition": "cut",
+      "pipEnabled": false,
+      "lensFlareEnabled": false,
+      "themeMode": "clean_light",
+      "ctaText": null,
+      "ctaSubtext": null
+    },
+    {
+      "id": "S06",
+      "type": "contrast_night",
+      "startSec": 13.5,
+      "durationSec": 3.0,
+      "headline": "Brilla en la oscuridad",
+      "subheadline": "",
+      "mediaUrl": "https://image.pollinations.ai/prompt/Exterior%20night%20scene%2C%20Ezviz%20H8c%20Pro%202K%20illuminated%20by%20warm%20light%2C%20minimalistic%20white%20background%2C%20subtle%20blue%20accents%2C%20no%20text?width=768&height=1344&seed=206&model=flux&nologo=true&enhance=true",
+      "videoUrl": "",
+      "isFullBleedKeyframe": true,
+      "mediaFallbackLabel": "Camara Wifi Ezviz H8c Pro 2k 3mp Fullhd 360 Audio Motorizada Exterior",
+      "specs": [],
+      "cameraMotion": "ken_burns_in",
+      "transition": "cut",
+      "pipEnabled": false,
+      "lensFlareEnabled": true,
+      "themeMode": "night",
+      "ctaText": null,
+      "ctaSubtext": null
+    },
+    {
+      "id": "S07",
+      "type": "outro_white",
+      "startSec": 16.5,
+      "durationSec": 3.0,
+      "headline": "DDR Computación · ddr.com.ar",
+      "subheadline": "",
+      "mediaUrl": "https://ddr.com.ar/wp-content/uploads/2026/10/D_NQ_NP_2X_922275-MLA79864696600_102024-F-965x1024.webp",
+      "videoUrl": "",
+      "isFullBleedKeyframe": false,
+      "mediaFallbackLabel": "Camara Wifi Ezviz H8c Pro 2k 3mp Fullhd 360 Audio Motorizada Exterior",
+      "specs": [],
+      "cameraMotion": "static",
+      "transition": "cut",
+      "pipEnabled": false,
+      "lensFlareEnabled": false,
+      "themeMode": "white_outro",
+      "ctaText": "Conseguilo en ddr.com.ar",
+      "ctaSubtext": "Garantía oficial · Envíos a todo el país"
+    }
+  ],
+  "subtitles": [
+    {
+      "id": "sub_1",
+      "startSec": 0.2,
+      "endSec": 1.74,
+      "text": "Conocé la Ezviz H8c"
+    },
+    {
+      "id": "sub_2",
+      "startSec": 1.74,
+      "endSec": 3.28,
+      "text": "Pro 2K. Movimiento panorámico"
+    },
+    {
+      "id": "sub_3",
+      "startSec": 3.28,
+      "endSec": 4.82,
+      "text": "de 350°, inclinación 80°."
+    },
+    {
+      "id": "sub_4",
+      "startSec": 4.82,
+      "endSec": 6.35,
+      "text": "Instala en minutos, diseño"
+    },
+    {
+      "id": "sub_5",
+      "startSec": 6.35,
+      "endSec": 7.89,
+      "text": "compacto. Control inteligente, día"
+    },
+    {
+      "id": "sub_6",
+      "startSec": 7.89,
+      "endSec": 9.43,
+      "text": "y noche automático. Visión"
+    },
+    {
+      "id": "sub_7",
+      "startSec": 9.43,
+      "endSec": 10.97,
+      "text": "nocturna hasta 30 metros."
+    },
+    {
+      "id": "sub_8",
+      "startSec": 10.97,
+      "endSec": 12.51,
+      "text": "Brilla en la oscuridad,"
+    },
+    {
+      "id": "sub_9",
+      "startSec": 12.51,
+      "endSec": 14.05,
+      "text": "sin perder detalle. Consigue"
+    },
+    {
+      "id": "sub_10",
+      "startSec": 14.05,
+      "endSec": 15.58,
+      "text": "la tuya en DDR"
+    },
+    {
+      "id": "sub_11",
+      "startSec": 15.58,
+      "endSec": 16.38,
+      "text": "Computación."
+    }
+  ],
+  "audio": {
+    "voiceoverUrl": "",
+    "musicUrl": "",
+    "musicVolume": 0.25,
+    "voiceoverVolume": 1.0
+  }
+}

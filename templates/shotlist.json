@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ddr-ads-studio.local/schemas/shotlist.json",
+  "project_slug": "",
+  "fps": 30,
+  "shots": [
+    {
+      "shot_id": "SH01",
+      "scene_id": "S01",
+      "focal_length_mm": 85,
+      "aperture": "f/1.8",
+      "camera_trajectory": "push_in_12pct",
+      "lighting_setup": "rim_cyan_key_softbox_left",
+      "depth_of_field": "shallow",
+      "motion_blur": false,
+      "render_strategy": "remotion_real_photo | cloud_ai_image | cloud_ai_video",
+      "estimated_cost_usd": 0.0
+    }
+  ]
+}

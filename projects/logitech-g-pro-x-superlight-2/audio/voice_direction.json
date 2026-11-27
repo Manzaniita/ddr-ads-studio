@@ -1,0 +1,110 @@
+{
+  "provider": "edge-tts",
+  "voice": "es-AR-TomasNeural",
+  "status": "dry_run_estimated",
+  "audio_file": "C:\\Users\\PC\\Desktop\\ddr publicidad\\projects\\logitech-g-pro-x-superlight-2\\audio\\voiceover.mp3",
+  "srt_file": "C:\\Users\\PC\\Desktop\\ddr publicidad\\projects\\logitech-g-pro-x-superlight-2\\scripts\\subtitles.srt",
+  "captions": [
+    {
+      "text": "Tu setup está pidiendo",
+      "startSec": 0.2,
+      "endSec": 1.74
+    },
+    {
+      "text": "este upgrade: Logitech G",
+      "startSec": 1.74,
+      "endSec": 3.28
+    },
+    {
+      "text": "Pro X Superlight 2.",
+      "startSec": 3.28,
+      "endSec": 4.82
+    },
+    {
+      "text": "Te presentamos Logitech G",
+      "startSec": 4.82,
+      "endSec": 6.35
+    },
+    {
+      "text": "Pro X Superlight 2.",
+      "startSec": 6.35,
+      "endSec": 7.89
+    },
+    {
+      "text": "Diseñado para rendir al",
+      "startSec": 7.89,
+      "endSec": 9.43
+    },
+    {
+      "text": "máximo en cada sesión.",
+      "startSec": 9.43,
+      "endSec": 10.97
+    },
+    {
+      "text": "Destaca por su Marca",
+      "startSec": 10.97,
+      "endSec": 12.51
+    },
+    {
+      "text": "DDR Computación, Modelo Logitech",
+      "startSec": 12.51,
+      "endSec": 14.05
+    },
+    {
+      "text": "G Pro X Superlight",
+      "startSec": 14.05,
+      "endSec": 15.58
+    },
+    {
+      "text": "2, Garantía Oficial en",
+      "startSec": 15.58,
+      "endSec": 17.12
+    },
+    {
+      "text": "DDR Computación, pensado para",
+      "startSec": 17.12,
+      "endSec": 18.66
+    },
+    {
+      "text": "que no pierdas ni",
+      "startSec": 18.66,
+      "endSec": 20.2
+    },
+    {
+      "text": "un milisegundo. Precisión, durabilidad",
+      "startSec": 20.2,
+      "endSec": 21.74
+    },
+    {
+      "text": "y respaldo real para",
+      "startSec": 21.74,
+      "endSec": 23.28
+    },
+    {
+      "text": "llevar tu escritorio al",
+      "startSec": 23.28,
+      "endSec": 24.82
+    },
+    {
+      "text": "siguiente nivel. Conseguilo hoy",
+      "startSec": 24.82,
+      "endSec": 26.35
+    },
+    {
+      "text": "en ddr.com.ar con garantía",
+      "startSec": 26.35,
+      "endSec": 27.89
+    },
+    {
+      "text": "oficial y envíos a",
+      "startSec": 27.89,
+      "endSec": 29.43
+    },
+    {
+      "text": "todo el país.",
+      "startSec": 29.43,
+      "endSec": 30.58
+    }
+  ],
+  "cost_usd": 0.0
+}

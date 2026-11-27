@@ -1,0 +1,73 @@
+{
+  "source_url": "https://ddr.com.ar/producto/logitech-g-pro-x-superlight-2",
+  "slug": "logitech-g-pro-x-superlight-2",
+  "brand": "DDR Computación",
+  "model": "Logitech G Pro X Superlight 2",
+  "sku": "LOGITECH-G-PRO-X",
+  "category": "Tecnología & Hardware",
+  "price_ars": null,
+  "currency": "ARS",
+  "stock_status": "verificar_en_tienda",
+  "description": "Producto publicado en DDR Computación: Logitech G Pro X Superlight 2.",
+  "verified_specs": [
+    {
+      "label": "Marca",
+      "value": "DDR Computación",
+      "source": "ddr_store",
+      "verified": true
+    },
+    {
+      "label": "Modelo",
+      "value": "Logitech G Pro X Superlight 2",
+      "source": "ddr_store",
+      "verified": true
+    },
+    {
+      "label": "Garantía",
+      "value": "Oficial en DDR Computación",
+      "source": "ddr_store",
+      "verified": true
+    }
+  ],
+  "unverified_claims": [],
+  "real_benefits": [
+    "Rendimiento confiable respaldado por garantía oficial",
+    "Disponibilidad directa en DDR Computación con envíos a todo el país"
+  ],
+  "target_audience": [
+    "Gamers y entusiastas de PC",
+    "Profesionales y creadores de contenido"
+  ],
+  "problems_solved": [
+    "Cuellos de botella o periféricos imprecisos en el setup diario"
+  ],
+  "differentiators": [
+    "Diseño y especificaciones oficiales de DDR Computación"
+  ],
+  "limitations": [],
+  "visual_characteristics": {
+    "colors": [
+      "Negro mate",
+      "Detalles tecnológicos"
+    ],
+    "materials": [
+      "Acabado premium"
+    ],
+    "key_angles": [
+      "Frontal",
+      "Tres cuartos",
+      "Detalle"
+    ],
+    "logo_positions": [
+      "Superior / frontal"
+    ]
+  },
+  "reference_images": [],
+  "sources": [
+    {
+      "title": "DDR Computación — Logitech G Pro X Superlight 2",
+      "url": "https://ddr.com.ar/producto/logitech-g-pro-x-superlight-2",
+      "tier": "ddr_store"
+    }
+  ]
+}

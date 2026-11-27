@@ -1,0 +1,23 @@
+{
+  "project_slug": "camara-wifi-ezviz-h8c-pro-2k-3mp-fullhd-360-audio-motorizada",
+  "concept": "Comercial tecnológico minimalista de 7 escenas para Camara Wifi Ezviz H8c Pro 2k 3mp Fullhd 360 Audio Motorizada Exterior",
+  "visual_style": "Estética comercial minimalista limpia en blancos y celeste DDR, recuadro PiP en acción, contraste nocturno con lens flare cálido y outro blanco",
+  "color_palette": {
+    "background": "#F8FAFC",
+    "surface": "#E0F2FE",
+    "accent": "#0284C7",
+    "secondary": "#38BDF8",
+    "highlight_yellow": "#FACC15",
+    "night_contrast": "#050811",
+    "text": "#0F172A"
+  },
+  "typography": {
+    "display": "Inter ExtraBold",
+    "subtitle_position": "upper_third",
+    "subtitle_style": "white_bold_black_stroke_yellow_keywords"
+  },
+  "pacing": "Ritmo rápido de 7 escenas (2 a 3 segundos por bloque, 1 beneficio por escena)",
+  "angle": "tech_premium",
+  "_deliverable": "scripts/creative_direction.json",
+  "_note": "Dirección comercial minimalista 7 escenas + PiP + contraste nocturno"
+}

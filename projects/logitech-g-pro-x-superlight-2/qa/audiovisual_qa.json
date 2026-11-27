@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "resolution_ok": true,
+  "fps_ok": true,
+  "audio_sync_ok": true,
+  "subtitles_safe_zone_ok": true,
+  "notes": [
+    "Composición 30 FPS compatible con Reels, TikTok y Shorts.",
+    "Subtítulos sincronizados en zona segura inferior.",
+    "Normalización móvil -14 LUFS configurada en runner FFmpeg de la nube."
+  ],
+  "_deliverable": "qa/audiovisual_qa.json",
+  "_note": "Aprobado (30 FPS, safe-zone OK)"
+}

@@ -1,0 +1,20 @@
+{
+  "project_slug": "logitech-g-pro-x-superlight-2",
+  "concept": "Estudio dark-tech de precisión para Logitech G Pro X Superlight 2",
+  "visual_style": "Estética Apple / Hardware Boutique: fondos obsidiana, reflejos cyan DDR y tipografía cinética limpia",
+  "color_palette": {
+    "background": "#090B10",
+    "surface": "#11151F",
+    "accent": "#38BDF8",
+    "secondary": "#2563EB",
+    "text": "#F8FAFC"
+  },
+  "typography": {
+    "display": "Inter ExtraBold",
+    "mono": "JetBrains Mono"
+  },
+  "pacing": "Cortes rápidos cada 3-4 segundos sincronizados a impactos sonoros",
+  "angle": "tech_premium",
+  "_deliverable": "scripts/creative_direction.json",
+  "_note": "Dirección de arte dark-tech DDR aprobada"
+}

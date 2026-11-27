@@ -1,0 +1,18 @@
+{
+  "project_slug": "camara-wifi-ezviz-h8c-pro-2k-3mp-fullhd-360-audio-motorizada",
+  "engine": "Remotion 4 (Cloud Render via GitHub Actions)",
+  "spec_callouts": [
+    "Movimiento panorámico: 350°, Inclinación: 80°",
+    "Día y noche: Filtro de paso infrarrojo con cambio automático",
+    "Alcance de la visión nocturna mediante infrarrojos: 30M",
+    "Compresión de vídeo: H.265/H.264"
+  ],
+  "effects": [
+    "specular_light_sweep",
+    "spring_scale_reveal",
+    "kinetic_captions_safe_zone"
+  ],
+  "brand_badge": "DDR Computación · ddr.com.ar",
+  "_deliverable": "assets/motion_graphics.json",
+  "_note": "4 callouts animados configurados"
+}

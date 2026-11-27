@@ -1,0 +1,78 @@
+{
+  "project_slug": "camara-wifi-ezviz-h8c-pro-2k-3mp-fullhd-360-audio-motorizada",
+  "fps": 30,
+  "shots": [
+    {
+      "shot_id": "SH01",
+      "scene_id": "S01",
+      "focal_length_mm": 50,
+      "aperture": "f/1.8",
+      "camera_trajectory": "zoom_in",
+      "lighting_setup": "Estudio minimalista blanco y celeste DDR",
+      "render_strategy": "remotion_real_photo",
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "shot_id": "SH02",
+      "scene_id": "S02",
+      "focal_length_mm": 50,
+      "aperture": "f/1.8",
+      "camera_trajectory": "macro_zoom",
+      "lighting_setup": "Estudio minimalista blanco y celeste DDR",
+      "render_strategy": "remotion_real_photo",
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "shot_id": "SH03",
+      "scene_id": "S03",
+      "focal_length_mm": 50,
+      "aperture": "f/1.8",
+      "camera_trajectory": "orbital_tilt",
+      "lighting_setup": "Estudio minimalista blanco y celeste DDR",
+      "render_strategy": "remotion_real_photo",
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "shot_id": "SH04",
+      "scene_id": "S04",
+      "focal_length_mm": 50,
+      "aperture": "f/1.8",
+      "camera_trajectory": "pip_zoom",
+      "lighting_setup": "Estudio minimalista blanco y celeste DDR",
+      "render_strategy": "remotion_real_photo",
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "shot_id": "SH05",
+      "scene_id": "S05",
+      "focal_length_mm": 50,
+      "aperture": "f/1.8",
+      "camera_trajectory": "pan_right",
+      "lighting_setup": "Estudio minimalista blanco y celeste DDR",
+      "render_strategy": "remotion_real_photo",
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "shot_id": "SH06",
+      "scene_id": "S06",
+      "focal_length_mm": 50,
+      "aperture": "f/1.8",
+      "camera_trajectory": "night_flare",
+      "lighting_setup": "Nocturno con destello cálido (lens flare)",
+      "render_strategy": "remotion_real_photo",
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "shot_id": "SH07",
+      "scene_id": "S07",
+      "focal_length_mm": 50,
+      "aperture": "f/1.8",
+      "camera_trajectory": "static_pulse",
+      "lighting_setup": "Estudio minimalista blanco y celeste DDR",
+      "render_strategy": "remotion_real_photo",
+      "estimated_cost_usd": 0.0
+    }
+  ],
+  "_deliverable": "storyboard/shotlist.json",
+  "_note": "7 tomas técnicas definidas ($0)"
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://ddr-ads-studio.local/schemas/scene_prompt.json",
+  "scene_id": "S01",
+  "provider": "pollinations | huggingface | colab_comfyui | remotion_only",
+  "model": "flux",
+  "prompt": "",
+  "negative_prompt": "deformed logo, melted ports, extra buttons, blurry text, watermark, low resolution",
+  "aspect_ratio": "9:16",
+  "preserve_product_identity": true,
+  "reference_image": "",
+  "estimated_cost_usd": 0.0
+}

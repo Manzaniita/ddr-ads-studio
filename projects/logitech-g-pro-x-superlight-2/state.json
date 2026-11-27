@@ -1,0 +1,226 @@
+{
+  "project_slug": "logitech-g-pro-x-superlight-2",
+  "source_url": "https://ddr.com.ar/producto/logitech-g-pro-x-superlight-2",
+  "pipeline": "product_ad_30s",
+  "status": "completed",
+  "created_at": "2026-11-27T17:49:02.538910+00:00",
+  "updated_at": "2026-11-27T17:49:03.775458+00:00",
+  "agents": {
+    "01_executive_director": {
+      "id": "01_executive_director",
+      "name": "Executive Ad Director",
+      "group": "Dirección y Planificación",
+      "status": "done",
+      "provider": "local_deterministic",
+      "deliverable": "research/production_plan.json",
+      "note": "Plan aprobado (30s, $0 cap)",
+      "updated_at": "2026-11-27T17:49:02.546359+00:00"
+    },
+    "02_product_intelligence": {
+      "id": "02_product_intelligence",
+      "name": "Product Intelligence Agent",
+      "group": "Dirección y Planificación",
+      "status": "done",
+      "provider": "local_deterministic",
+      "deliverable": "research/product_research.json",
+      "note": "3 specs y 0 fotos reales",
+      "updated_at": "2026-11-27T17:49:03.740569+00:00"
+    },
+    "03_source_verification": {
+      "id": "03_source_verification",
+      "name": "Source Verification Agent",
+      "group": "Dirección y Planificación",
+      "status": "done",
+      "provider": "local_deterministic",
+      "deliverable": "research/verification_report.json",
+      "note": "Verificado (3 specs aprobadas)",
+      "updated_at": "2026-11-27T17:49:03.741830+00:00"
+    },
+    "04_marketing_strategist": {
+      "id": "04_marketing_strategist",
+      "name": "Marketing Strategist Agent",
+      "group": "Estrategia y Creatividad",
+      "status": "done",
+      "provider": "local_deterministic",
+      "deliverable": "scripts/advertising_brief.json",
+      "note": "Ángulo: tech_premium",
+      "updated_at": "2026-11-27T17:49:03.744167+00:00"
+    },
+    "05_hook_specialist": {
+      "id": "05_hook_specialist",
+      "name": "Hook Specialist",
+      "group": "Estrategia y Creatividad",
+      "status": "done",
+      "provider": "local_deterministic",
+      "deliverable": "scripts/hooks.json",
+      "note": "3 hooks evaluados",
+      "updated_at": "2026-11-27T17:49:03.746827+00:00"
+    },
+    "06_creative_director": {
+      "id": "06_creative_director",
+      "name": "Creative Director Agent",
+      "group": "Estrategia y Creatividad",
+      "status": "done",
+      "provider": "local_deterministic",
+      "deliverable": "scripts/creative_direction.json",
+      "note": "Dirección de arte dark-tech DDR aprobada",
+      "updated_at": "2026-11-27T17:49:03.748183+00:00"
+    },
+    "07_copywriter_script": {
+      "id": "07_copywriter_script",
+      "name": "Copywriter & Script Agent",
+      "group": "Estrategia y Creatividad",
+      "status": "done",
+      "provider": "local_deterministic",
+      "deliverable": "scripts/script.json",
+      "note": "5 escenas guionadas (30s)",
+      "updated_at": "2026-11-27T17:49:03.750427+00:00"
+    },
+    "08_storyboard": {
+      "id": "08_storyboard",
+      "name": "Storyboard Agent",
+      "group": "Producción Audiovisual",
+      "status": "done",
+      "provider": "local_deterministic",
+      "deliverable": "storyboard/storyboard.json",
+      "note": "5 escenas planificadas",
+      "updated_at": "2026-11-27T17:49:03.751841+00:00"
+    },
+    "09_product_fidelity": {
+      "id": "09_product_fidelity",
+      "name": "Product Visual Fidelity Agent",
+      "group": "Producción Audiovisual",
+      "status": "done",
+      "provider": "local_deterministic",
+      "deliverable": "storyboard/product_fidelity.json",
+      "note": "Fidelidad protegida (0 refs oficiales)",
+      "updated_at": "2026-11-27T17:49:03.753209+00:00"
+    },
+    "10_cinematography": {
+      "id": "10_cinematography",
+      "name": "Cinematography Agent",
+      "group": "Producción Audiovisual",
+      "status": "done",
+      "provider": "local_deterministic",
+      "deliverable": "storyboard/shotlist.json",
+      "note": "5 tomas técnicas definidas ($0)",
+      "updated_at": "2026-11-27T17:49:03.754645+00:00"
+    },
+    "11_visual_generation": {
+      "id": "11_visual_generation",
+      "name": "Visual Generation Agent",
+      "group": "Producción Audiovisual",
+      "status": "done",
+      "provider": "local_deterministic",
+      "deliverable": "assets/visual_manifest.json",
+      "note": "5 assets listos ($0, 0% GPU local)",
+      "updated_at": "2026-11-27T17:49:03.756199+00:00"
+    },
+    "12_motion_graphics": {
+      "id": "12_motion_graphics",
+      "name": "Motion Graphics Agent",
+      "group": "Producción Audiovisual",
+      "status": "done",
+      "provider": "local_deterministic",
+      "deliverable": "assets/motion_graphics.json",
+      "note": "3 callouts animados configurados",
+      "updated_at": "2026-11-27T17:49:03.757886+00:00"
+    },
+    "13_voice_director": {
+      "id": "13_voice_director",
+      "name": "Voice Director Agent",
+      "group": "Producción Audiovisual",
+      "status": "done",
+      "provider": "edge-tts",
+      "deliverable": "audio/voice_direction.json",
+      "note": "Voz es-AR-TomasNeural (dry_run_estimated)",
+      "updated_at": "2026-11-27T17:49:03.761380+00:00"
+    },
+    "14_sound_design": {
+      "id": "14_sound_design",
+      "name": "Audio & Sound Design Agent",
+      "group": "Producción Audiovisual",
+      "status": "done",
+      "provider": "local_deterministic",
+      "deliverable": "audio/audio_plan.json",
+      "note": "6 pistas A1–A6 (modern_tech_uplift, 122 BPM)",
+      "updated_at": "2026-11-27T17:49:03.763456+00:00"
+    },
+    "15_video_editor": {
+      "id": "15_video_editor",
+      "name": "Video Editor Agent",
+      "group": "Producción Audiovisual",
+      "status": "done",
+      "provider": "local_deterministic",
+      "deliverable": "timeline/timeline.json",
+      "note": "Timeline Remotion v1.0 lista (5 escenas, 20 subtítulos)",
+      "updated_at": "2026-11-27T17:49:03.768894+00:00"
+    },
+    "16_advertising_qa": {
+      "id": "16_advertising_qa",
+      "name": "Advertising QA Agent",
+      "group": "Control de Calidad",
+      "status": "done",
+      "provider": "local_deterministic",
+      "deliverable": "qa/advertising_qa.json",
+      "note": "Aprobado (9.3/10)",
+      "updated_at": "2026-11-27T17:49:03.770713+00:00"
+    },
+    "17_audiovisual_qa": {
+      "id": "17_audiovisual_qa",
+      "name": "Audio Visual QA Agent",
+      "group": "Control de Calidad",
+      "status": "done",
+      "provider": "local_deterministic",
+      "deliverable": "qa/audiovisual_qa.json",
+      "note": "Aprobado (30 FPS, safe-zone OK)",
+      "updated_at": "2026-11-27T17:49:03.773433+00:00"
+    },
+    "18_brand_safety": {
+      "id": "18_brand_safety",
+      "name": "Product Claims & Brand Safety Agent",
+      "group": "Control de Calidad",
+      "status": "done",
+      "provider": "local_deterministic",
+      "deliverable": "qa/qa_report.json",
+      "note": "Certificado listo para render en la nube",
+      "updated_at": "2026-11-27T17:49:03.774978+00:00"
+    }
+  },
+  "deliverables": {
+    "01_executive_director": "research/production_plan.json",
+    "02_product_intelligence": "research/product_research.json",
+    "03_source_verification": "research/verification_report.json",
+    "04_marketing_strategist": "scripts/advertising_brief.json",
+    "05_hook_specialist": "scripts/hooks.json",
+    "06_creative_director": "scripts/creative_direction.json",
+    "07_copywriter_script": "scripts/script.json",
+    "08_storyboard": "storyboard/storyboard.json",
+    "09_product_fidelity": "storyboard/product_fidelity.json",
+    "10_cinematography": "storyboard/shotlist.json",
+    "11_visual_generation": "assets/visual_manifest.json",
+    "12_motion_graphics": "assets/motion_graphics.json",
+    "13_voice_director": "audio/voice_direction.json",
+    "14_sound_design": "audio/audio_plan.json",
+    "15_video_editor": "timeline/timeline.json",
+    "16_advertising_qa": "qa/advertising_qa.json",
+    "17_audiovisual_qa": "qa/audiovisual_qa.json",
+    "18_brand_safety": "qa/qa_report.json"
+  },
+  "cloud_render": {
+    "status": "not_triggered",
+    "target": "github_actions"
+  },
+  "budget": {
+    "project_slug": "logitech-g-pro-x-superlight-2",
+    "budget_cap_usd": 0.0,
+    "spent_usd": 0.0,
+    "remaining_usd": 0.0,
+    "allow_paid_providers": false,
+    "total_calls": 5,
+    "providers_used": [
+      "edge-tts",
+      "local_deterministic"
+    ]
+  }
+}

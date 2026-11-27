@@ -1,0 +1,41 @@
+{
+  "project_slug": "logitech-g-pro-x-superlight-2",
+  "objective": "conversion",
+  "platforms": [
+    "instagram_reels",
+    "tiktok",
+    "youtube_shorts"
+  ],
+  "duration_seconds": 30,
+  "buyer_persona": {
+    "segment": "Gamers y entusiastas de PC",
+    "pain_points": [
+      "Cuellos de botella o periféricos imprecisos en el setup diario"
+    ],
+    "purchase_triggers": [
+      "Rendimiento comprobado",
+      "Garantía oficial en Argentina",
+      "Envío rápido"
+    ],
+    "objections": [
+      "¿Vale la pena el upgrade?",
+      "¿Tiene soporte local?"
+    ]
+  },
+  "creative_angle": "tech_premium",
+  "emotional_benefit": "Sentir precisión y potencia real desde el primer minuto en tu setup",
+  "functional_benefits": [
+    "Marca: DDR Computación",
+    "Modelo: Logitech G Pro X Superlight 2",
+    "Garantía: Oficial en DDR Computación"
+  ],
+  "cta": {
+    "primary": "Conseguilo hoy en ddr.com.ar",
+    "secondary": "Garantía oficial · Envíos a todo el país"
+  },
+  "brand_guidelines": {
+    "brand_name": "DDR Computación",
+    "website": "ddr.com.ar",
+    "tone": "técnico, moderno, directo, sin humo"
+  }
+}

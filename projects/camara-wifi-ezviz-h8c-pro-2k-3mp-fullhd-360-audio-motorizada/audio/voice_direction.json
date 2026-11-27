@@ -1,0 +1,65 @@
+{
+  "provider": "edge-tts",
+  "voice": "es-AR-TomasNeural",
+  "status": "synthesized_cloud_ok",
+  "audio_file": "C:\\Users\\PC\\Desktop\\ddr publicidad\\projects\\camara-wifi-ezviz-h8c-pro-2k-3mp-fullhd-360-audio-motorizada\\audio\\voiceover.mp3",
+  "srt_file": "C:\\Users\\PC\\Desktop\\ddr publicidad\\projects\\camara-wifi-ezviz-h8c-pro-2k-3mp-fullhd-360-audio-motorizada\\scripts\\subtitles.srt",
+  "captions": [
+    {
+      "text": "Conocé la Ezviz H8c",
+      "startSec": 0.2,
+      "endSec": 1.74
+    },
+    {
+      "text": "Pro 2K. Movimiento panorámico",
+      "startSec": 1.74,
+      "endSec": 3.28
+    },
+    {
+      "text": "de 350°, inclinación 80°.",
+      "startSec": 3.28,
+      "endSec": 4.82
+    },
+    {
+      "text": "Instala en minutos, diseño",
+      "startSec": 4.82,
+      "endSec": 6.35
+    },
+    {
+      "text": "compacto. Control inteligente, día",
+      "startSec": 6.35,
+      "endSec": 7.89
+    },
+    {
+      "text": "y noche automático. Visión",
+      "startSec": 7.89,
+      "endSec": 9.43
+    },
+    {
+      "text": "nocturna hasta 30 metros.",
+      "startSec": 9.43,
+      "endSec": 10.97
+    },
+    {
+      "text": "Brilla en la oscuridad,",
+      "startSec": 10.97,
+      "endSec": 12.51
+    },
+    {
+      "text": "sin perder detalle. Consigue",
+      "startSec": 12.51,
+      "endSec": 14.05
+    },
+    {
+      "text": "la tuya en DDR",
+      "startSec": 14.05,
+      "endSec": 15.58
+    },
+    {
+      "text": "Computación.",
+      "startSec": 15.58,
+      "endSec": 16.38
+    }
+  ],
+  "cost_usd": 0.0
+}

@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "campaignId": "ejemplo-producto",
+  "fps": 30,
+  "durationSec": 30,
+  "format": "9:16",
+  "brand": {
+    "name": "DDR Computación",
+    "tagline": "Hardware & Gaming · Garantía Oficial",
+    "accentColor": "#38BDF8",
+    "secondaryAccent": "#2563EB",
+    "backgroundColor": "#090B10",
+    "logoText": "DDR",
+    "handle": "@ddrcomputacion",
+    "website": "ddr.com.ar"
+  },
+  "product": {
+    "sku": "DDR-SKU-001",
+    "name": "",
+    "brand": "",
+    "category": "Hardware",
+    "priceArs": 0,
+    "installments": "Cuotas sin interés · Envíos a todo el país",
+    "url": "https://ddr.com.ar",
+    "verifiedSpecs": []
+  },
+  "scenes": [
+    {
+      "id": "S01",
+      "type": "hook",
+      "startSec": 0,
+      "durationSec": 3,
+      "headline": "",
+      "subheadline": "",
+      "mediaUrl": "",
+      "mediaFallbackLabel": "DDR Hardware",
+      "cameraMotion": "ken_burns_in",
+      "transition": "cut",
+      "specs": []
+    }
+  ],
+  "subtitles": [
+    {
+      "id": "sub_1",
+      "startSec": 0.2,
+      "endSec": 1.6,
+      "text": ""
+    }
+  ],
+  "audio": {
+    "voiceoverUrl": "",
+    "musicUrl": "",
+    "musicVolume": 0.25,
+    "voiceoverVolume": 1.0
+  }
+}

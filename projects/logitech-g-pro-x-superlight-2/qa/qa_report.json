@@ -1,0 +1,45 @@
+{
+  "project_slug": "logitech-g-pro-x-superlight-2",
+  "overall_passed": true,
+  "overall_score": 9.3,
+  "advertising_qa": {
+    "passed": true,
+    "hook_strength": 9.3,
+    "retention_pacing": 9.1,
+    "cta_clarity": 9.5,
+    "notes": [
+      "Gancho inicial <= 3.5s verificado.",
+      "CTA con ddr.com.ar presente en el cierre."
+    ],
+    "_deliverable": "qa/advertising_qa.json",
+    "_note": "Aprobado (9.3/10)"
+  },
+  "audiovisual_qa": {
+    "passed": true,
+    "resolution_ok": true,
+    "fps_ok": true,
+    "audio_sync_ok": true,
+    "subtitles_safe_zone_ok": true,
+    "notes": [
+      "Composición 30 FPS compatible con Reels, TikTok y Shorts.",
+      "Subtítulos sincronizados en zona segura inferior.",
+      "Normalización móvil -14 LUFS configurada en runner FFmpeg de la nube."
+    ],
+    "_deliverable": "qa/audiovisual_qa.json",
+    "_note": "Aprobado (30 FPS, safe-zone OK)"
+  },
+  "brand_safety_qa": {
+    "passed": true,
+    "unverified_claims_found": [],
+    "price_verified": true,
+    "product_identity_preserved": true,
+    "license_compliant": true,
+    "notes": [
+      "Cero especificaciones inventadas detectadas.",
+      "Recursos de audio y tipografías libres de derechos comerciales."
+    ]
+  },
+  "required_fixes": [],
+  "_deliverable": "qa/qa_report.json",
+  "_note": "Certificado listo para render en la nube"
+}

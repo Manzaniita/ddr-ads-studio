@@ -1,0 +1,35 @@
+{
+  "$schema": "https://ddr-ads-studio.local/schemas/advertising_brief.json",
+  "project_slug": "",
+  "objective": "conversion | awareness | product_reveal",
+  "platforms": ["instagram_reels", "tiktok", "youtube_shorts"],
+  "duration_seconds": 30,
+  "buyer_persona": {
+    "segment": "",
+    "pain_points": [],
+    "purchase_triggers": [],
+    "objections": []
+  },
+  "creative_angle": "problem_solution | product_in_action | cinematic | tech_premium | demo | ugc_stylized",
+  "emotional_benefit": "",
+  "functional_benefits": [],
+  "approved_hooks": [
+    {
+      "id": "hook_1",
+      "type": "visual_impact | question | macro_reveal | immediate_demo",
+      "text": "",
+      "visual_action": "",
+      "impact_score": 9.0,
+      "selected": true
+    }
+  ],
+  "cta": {
+    "primary": "Conseguilo en ddr.com.ar",
+    "secondary": "Envíos a todo el país · Garantía oficial DDR Computación"
+  },
+  "brand_guidelines": {
+    "brand_name": "DDR Computación",
+    "website": "ddr.com.ar",
+    "tone": "técnico, confiable, directo, moderno"
+  }
+}

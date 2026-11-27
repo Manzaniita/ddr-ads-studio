@@ -1,0 +1,20 @@
+{
+  "$schema": "https://ddr-ads-studio.local/schemas/audio_plan.json",
+  "project_slug": "",
+  "voice_direction": {
+    "provider": "edge-tts",
+    "voice_id": "es-AR-TomasNeural",
+    "rate": "+4%",
+    "pitch": "+0Hz",
+    "style": "energetic_confident",
+    "emphasis_notes": []
+  },
+  "tracks": {
+    "A1_voice": { "file": "", "gain_db": 0.0, "lufs_target": -14 },
+    "A2_music": { "mood": "dark_tech_pulse", "bpm": 124, "gain_db": -16.0, "ducking_under_voice_db": -22.0 },
+    "A3_sfx": [],
+    "A4_ambience": { "type": "subtle_studio_hum", "gain_db": -28.0 },
+    "A5_foley": [],
+    "A6_transitions": []
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "project_slug": "logitech-g-pro-x-superlight-2",
+  "assets": [
+    {
+      "scene_id": "S01",
+      "source": "pollinations",
+      "url": "https://image.pollinations.ai/prompt/Ultra%20clean%20commercial%20studio%20product%20shot%20of%20Logitech%20G%20Pro%20X%20Superlight%202%2C%20dark%20obsidian%20desk%2C%20subtle%20cyan%20rim%20light%2C%20commercial%20tech%20photography?width=1080&height=1920&seed=101&model=flux&nologo=true",
+      "cost_usd": 0.0,
+      "video_plan": {
+        "scene_id": "S01",
+        "execution_mode": "cloud_image_plus_remotion",
+        "provider": "github_actions_remotion",
+        "estimated_cost_usd": 0.0,
+        "local_gpu_required": false
+      }
+    },
+    {
+      "scene_id": "S02",
+      "source": "pollinations",
+      "url": "https://image.pollinations.ai/prompt/Ultra%20clean%20commercial%20studio%20product%20shot%20of%20Logitech%20G%20Pro%20X%20Superlight%202%2C%20dark%20obsidian%20desk%2C%20subtle%20cyan%20rim%20light%2C%20commercial%20tech%20photography?width=1080&height=1920&seed=102&model=flux&nologo=true",
+      "cost_usd": 0.0,
+      "video_plan": {
+        "scene_id": "S02",
+        "execution_mode": "cloud_image_plus_remotion",
+        "provider": "github_actions_remotion",
+        "estimated_cost_usd": 0.0,
+        "local_gpu_required": false
+      }
+    },
+    {
+      "scene_id": "S03",
+      "source": "pollinations",
+      "url": "https://image.pollinations.ai/prompt/Ultra%20clean%20commercial%20studio%20product%20shot%20of%20Logitech%20G%20Pro%20X%20Superlight%202%2C%20dark%20obsidian%20desk%2C%20subtle%20cyan%20rim%20light%2C%20commercial%20tech%20photography?width=1080&height=1920&seed=103&model=flux&nologo=true",
+      "cost_usd": 0.0,
+      "video_plan": {
+        "scene_id": "S03",
+        "execution_mode": "cloud_image_plus_remotion",
+        "provider": "github_actions_remotion",
+        "estimated_cost_usd": 0.0,
+        "local_gpu_required": false
+      }
+    },
+    {
+      "scene_id": "S04",
+      "source": "pollinations",
+      "url": "https://image.pollinations.ai/prompt/Ultra%20clean%20commercial%20studio%20product%20shot%20of%20Logitech%20G%20Pro%20X%20Superlight%202%2C%20dark%20obsidian%20desk%2C%20subtle%20cyan%20rim%20light%2C%20commercial%20tech%20photography?width=1080&height=1920&seed=104&model=flux&nologo=true",
+      "cost_usd": 0.0,
+      "video_plan": {
+        "scene_id": "S04",
+        "execution_mode": "cloud_image_plus_remotion",
+        "provider": "github_actions_remotion",
+        "estimated_cost_usd": 0.0,
+        "local_gpu_required": false
+      }
+    },
+    {
+      "scene_id": "S05",
+      "source": "pollinations",
+      "url": "https://image.pollinations.ai/prompt/Ultra%20clean%20commercial%20studio%20product%20shot%20of%20Logitech%20G%20Pro%20X%20Superlight%202%2C%20dark%20obsidian%20desk%2C%20subtle%20cyan%20rim%20light%2C%20commercial%20tech%20photography?width=1080&height=1920&seed=105&model=flux&nologo=true",
+      "cost_usd": 0.0,
+      "video_plan": {
+        "scene_id": "S05",
+        "execution_mode": "cloud_image_plus_remotion",
+        "provider": "github_actions_remotion",
+        "estimated_cost_usd": 0.0,
+        "local_gpu_required": false
+      }
+    }
+  ],
+  "total_cost_usd": 0.0,
+  "_deliverable": "assets/visual_manifest.json",
+  "_note": "5 assets listos ($0, 0% GPU local)"
+}

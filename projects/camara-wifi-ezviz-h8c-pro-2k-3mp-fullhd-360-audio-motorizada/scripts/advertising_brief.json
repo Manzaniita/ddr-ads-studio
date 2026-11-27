@@ -1,0 +1,46 @@
+{
+  "campaign_id": "CAM-EZVIZ-H8C-20231127",
+  "funnel_stage": "MOF",
+  "angles": [
+    {
+      "angle_id": "A1",
+      "framework": "PAS",
+      "core_promise": "Observa cada rincón de tu entorno con visión 360° y detalle 2K",
+      "proof_points": [
+        "Movimiento panorámico: 350°, Inclinación: 80°",
+        "Alcance de la visión nocturna mediante infrarrojos: 30M",
+        "Compresión de vídeo: H.265/H.264"
+      ],
+      "objection_handler": "Si te preocupa el almacenamiento, la cámara acepta micro‑SD de hasta 512 GB y puedes usar la nube EZVIZ bajo suscripción.",
+      "cta_primary": "Solicita la tuya por WhatsApp y aprovecha el stock inmediato",
+      "tone": "Informativo y confiable"
+    },
+    {
+      "angle_id": "A2",
+      "framework": "AIDA",
+      "core_promise": "Control total desde tu móvil: gira, inclina y habla con quien está fuera",
+      "proof_points": [
+        "Red cableada: RJ45 x 1 (puerto Ethernet adaptativo 10M/100M)",
+        "Día y noche: Filtro de paso infrarrojo con cambio automático",
+        "Audio bidireccional: 360 Audio"
+      ],
+      "objection_handler": "Con la conexión Ethernet garantizas señal estable sin interrupciones, ideal para streaming en vivo.",
+      "cta_primary": "Haz clic y compra con cuotas sin interés",
+      "tone": "Dinámico y cercano"
+    },
+    {
+      "angle_id": "A3",
+      "framework": "BAB",
+      "core_promise": "Antes: cámaras con visión limitada y audio unidireccional. Después: la Ezviz H8c Pro cubre 360°, día y noche, y habla contigo. Puente: la única cámara con movimiento 350° y almacenamiento local de 512 GB",
+      "proof_points": [
+        "Movimiento panorámico: 350°, Inclinación: 80°",
+        "Almacenamiento local: Ranura para tarjetas micro‑SD (hasta 512 GB)",
+        "Día y noche: Filtro de paso infrarrojo con cambio automático"
+      ],
+      "objection_handler": "Aunque la suscripción a la nube tiene costo, el micro‑SD te permite grabar sin gastos recurrentes.",
+      "cta_primary": "Compra ahora y recibe garantía oficial",
+      "tone": "Persuasivo y comparativo"
+    }
+  ],
+  "recommended_angle_id": "A1"
+}

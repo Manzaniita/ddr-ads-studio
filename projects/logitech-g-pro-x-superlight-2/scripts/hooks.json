@@ -1,0 +1,29 @@
+{
+  "project_slug": "logitech-g-pro-x-superlight-2",
+  "hooks": [
+    {
+      "id": "hook_1",
+      "type": "macro_reveal",
+      "text": "Tu setup está pidiendo este upgrade: Logitech G Pro X Superlight 2.",
+      "visual_action": "Macro rápido con barrido de luz cyan sobre la silueta real del producto + impacto grave",
+      "impact_score": 9.4,
+      "selected": true
+    },
+    {
+      "id": "hook_2",
+      "type": "immediate_demo",
+      "text": "Mirá lo que cambia cuando sumás Logitech G Pro X Superlight 2 a tu escritorio.",
+      "visual_action": "Corte seco rítmico con entrada dinámica de specs verificadas",
+      "impact_score": 8.9,
+      "selected": false
+    },
+    {
+      "id": "hook_3",
+      "type": "direct_challenge",
+      "text": "Dejá de perder rendimiento por elegir mal tu hardware.",
+      "visual_action": "Transición de alto contraste al producto iluminado en estudio oscuro",
+      "impact_score": 8.7,
+      "selected": false
+    }
+  ]
+}

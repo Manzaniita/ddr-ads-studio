@@ -1,0 +1,39 @@
+{
+  "project_slug": "logitech-g-pro-x-superlight-2",
+  "official_references_count": 0,
+  "strategy": "cloud_studio_bg_with_spec_cards",
+  "protected_elements": [
+    "Logo del fabricante",
+    "Distribución de puertos/botones",
+    "Proporciones exactas"
+  ],
+  "scene_directives": [
+    {
+      "scene_id": "S01",
+      "mode": "ai_lifestyle_bg",
+      "approved_reference": ""
+    },
+    {
+      "scene_id": "S02",
+      "mode": "ai_lifestyle_bg",
+      "approved_reference": ""
+    },
+    {
+      "scene_id": "S03",
+      "mode": "ai_lifestyle_bg",
+      "approved_reference": ""
+    },
+    {
+      "scene_id": "S04",
+      "mode": "ai_lifestyle_bg",
+      "approved_reference": ""
+    },
+    {
+      "scene_id": "S05",
+      "mode": "ai_lifestyle_bg",
+      "approved_reference": ""
+    }
+  ],
+  "_deliverable": "storyboard/product_fidelity.json",
+  "_note": "Fidelidad protegida (0 refs oficiales)"
+}

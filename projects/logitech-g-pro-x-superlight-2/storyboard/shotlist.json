@@ -1,0 +1,58 @@
+{
+  "project_slug": "logitech-g-pro-x-superlight-2",
+  "fps": 30,
+  "shots": [
+    {
+      "shot_id": "SH01",
+      "scene_id": "S01",
+      "focal_length_mm": 85,
+      "aperture": "f/1.8",
+      "camera_trajectory": "zoom_in",
+      "lighting_setup": "Rim cyan #38BDF8 + softbox lateral controlado",
+      "render_strategy": "cloud_ai_image",
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "shot_id": "SH02",
+      "scene_id": "S02",
+      "focal_length_mm": 85,
+      "aperture": "f/1.8",
+      "camera_trajectory": "tilt_3d",
+      "lighting_setup": "Rim cyan #38BDF8 + softbox lateral controlado",
+      "render_strategy": "cloud_ai_image",
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "shot_id": "SH03",
+      "scene_id": "S03",
+      "focal_length_mm": 50,
+      "aperture": "f/1.8",
+      "camera_trajectory": "pan_right",
+      "lighting_setup": "Rim cyan #38BDF8 + softbox lateral controlado",
+      "render_strategy": "cloud_ai_image",
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "shot_id": "SH04",
+      "scene_id": "S04",
+      "focal_length_mm": 50,
+      "aperture": "f/1.8",
+      "camera_trajectory": "zoom_out",
+      "lighting_setup": "Rim cyan #38BDF8 + softbox lateral controlado",
+      "render_strategy": "cloud_ai_image",
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "shot_id": "SH05",
+      "scene_id": "S05",
+      "focal_length_mm": 50,
+      "aperture": "f/1.8",
+      "camera_trajectory": "static_pulse",
+      "lighting_setup": "Rim cyan #38BDF8 + softbox lateral controlado",
+      "render_strategy": "cloud_ai_image",
+      "estimated_cost_usd": 0.0
+    }
+  ],
+  "_deliverable": "storyboard/shotlist.json",
+  "_note": "5 tomas técnicas definidas ($0)"
+}

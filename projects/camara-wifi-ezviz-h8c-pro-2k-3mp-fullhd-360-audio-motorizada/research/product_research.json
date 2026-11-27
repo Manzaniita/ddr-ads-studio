@@ -1,0 +1,110 @@
+{
+  "sku": "r202399",
+  "brand": "Ezviz",
+  "model": "Camara Wifi Ezviz H8c Pro 2k 3mp Fullhd 360 Audio Motorizada Exterior",
+  "category": "peripheral",
+  "verified_specs": [
+    {
+      "label": "Movimiento panorámico",
+      "value": "350°, Inclinación: 80°",
+      "source": "ddr_store"
+    },
+    {
+      "label": "Día y noche",
+      "value": "Filtro de paso infrarrojo con cambio automático",
+      "source": "ddr_store"
+    },
+    {
+      "label": "Alcance de la visión nocturna mediante infrarrojos",
+      "value": "30M",
+      "source": "ddr_store"
+    },
+    {
+      "label": "Compresión de vídeo",
+      "value": "H.265/H.264",
+      "source": "ddr_store"
+    },
+    {
+      "label": "Tipo H.265",
+      "value": "Perfil principal",
+      "source": "ddr_store"
+    },
+    {
+      "label": "Red cableada",
+      "value": "RJ45 x 1 (puerto Ethernet adaptativo 10M/100M)",
+      "source": "ddr_store"
+    },
+    {
+      "label": "Almacenamiento local",
+      "value": "Ranura para tarjetas micro-SD (hasta 512 GB)",
+      "source": "ddr_store"
+    },
+    {
+      "label": "Almacenamiento en la nube",
+      "value": "Servicio de almacenamiento en la nube EZVIZ (requiere suscripción)",
+      "source": "ddr_store"
+    }
+  ],
+  "unverified_gaps": [],
+  "top_3_usps": [
+    "Rendimiento confiable respaldado por garantía oficial",
+    "Disponibilidad directa en DDR Computación con envíos a todo el país",
+    "Diseño y especificaciones oficiales de Ezviz"
+  ],
+  "target_persona": {
+    "segment": "Profesionales y creadores de contenido",
+    "pain_points": [
+      "Cuellos de botella o periféricos imprecisos en el setup diario"
+    ],
+    "desired_outcome": "Vigilancia de alta calidad con visión 360° y audio bidireccional para exteriores"
+  },
+  "commercial_offer": {
+    "price_display": "ARS $104,998.95",
+    "promo_hooks": [
+      "Stock inmediato",
+      "Envíos a todo el país",
+      "Garantía oficial"
+    ]
+  },
+  "source_url": "https://ddr.com.ar/producto/camara-wifi-ezviz-h8c-pro-2k-3mp-fullhd-360-audio-motorizada/",
+  "slug": "camara-wifi-ezviz-h8c-pro-2k-3mp-fullhd-360-audio-motorizada",
+  "reference_images": [
+    {
+      "url": "https://ddr.com.ar/wp-content/uploads/2026/10/D_NQ_NP_2X_922275-MLA79864696600_102024-F-965x1024.webp",
+      "source": "ddr_store",
+      "is_official": true,
+      "angle": "hero"
+    },
+    {
+      "url": "https://ddr.com.ar/wp-content/uploads/2026/10/D_NQ_NP_2X_642218-MLA92443864964_092025-F-753x1024.webp",
+      "source": "ddr_store",
+      "is_official": true,
+      "angle": "angle_1"
+    },
+    {
+      "url": "https://ddr.com.ar/wp-content/uploads/2026/10/D_NQ_NP_765286-MLA97462816033_112025-O.webp",
+      "source": "ddr_store",
+      "is_official": true,
+      "angle": "angle_2"
+    },
+    {
+      "url": "https://ddr.com.ar/wp-content/uploads/2026/10/D_NQ_NP_2X_721673-MLA96154074482_102025-F-1024x899.webp",
+      "source": "ddr_store",
+      "is_official": true,
+      "angle": "angle_3"
+    },
+    {
+      "url": "https://ddr.com.ar/wp-content/uploads/2026/10/D_NQ_NP_2X_945109-MLA79864593272_102024-F.webp",
+      "source": "ddr_store",
+      "is_official": true,
+      "angle": "angle_4"
+    },
+    {
+      "url": "https://ddr.com.ar/wp-content/uploads/2026/10/D_NQ_NP_2X_641577-MLA79864620162_102024-F-1024x521.webp",
+      "source": "ddr_store",
+      "is_official": true,
+      "angle": "angle_5"
+    }
+  ],
+  "price_ars": 104998.95
+}
